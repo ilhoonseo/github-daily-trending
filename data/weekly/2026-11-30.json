@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-11-30",
-  "fetched_at": "2026-11-30T08:37:26+09:00",
+  "fetched_at": "2026-11-30T14:45:35+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "description_ko": "업무 공간에서 최신 정보를 파악하고 에이전트를 관리하세요. 클릭 한 번으로 코드를 설계하고, 결정하고, 계획하고, 주석을 달고, 검토하고, 팀과 공유하고, 모든 피드백을 에이전트에게 전송할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 15693,
-      "forks": 1481,
-      "stars_period": 1487
+      "stars": 15727,
+      "forks": 1459,
+      "stars_period": 1370
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다.",
       "language": "TypeScript",
-      "stars": 14268,
-      "forks": 1757,
-      "stars_period": 2587
+      "stars": 14466,
+      "forks": 1760,
+      "stars_period": 2387
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "description_ko": "최신 웹 모범 사례를 반영하여 코딩 에이전트를 최신 상태로 유지하세요.",
       "language": "TypeScript",
-      "stars": 11759,
-      "forks": 850,
-      "stars_period": 1866
+      "stars": 11817,
+      "forks": 825,
+      "stars_period": 1662
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "description_ko": "자체 컴퓨터를 갖춘 오픈 소스 개인 에이전트. 청구서를 추적하고, 통화를 준비하고, 실제 웹사이트에서 체험판을 취소하며, 조치를 취하기 전에 사용자에게 확인을 요청합니다. 선택한 모델로 사용자의 기기에서 실행됩니다. n8n 제공.",
       "language": "TypeScript",
-      "stars": 5237,
-      "forks": 768,
-      "stars_period": 1695
+      "stars": 5330,
+      "forks": 780,
+      "stars_period": 2065
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "description_ko": "안전하고 빠르며 효율적이고 알리바바 규모에서 실전 검증을 거친 솔루션. 하이브리드 아키텍처 코드 검토 도구: 결정적 파이프라인 + LLM 에이전트, 정확한 라인 수준의 코멘트, 내장된 다국어 규칙 세트(NPE, 스레드 안전성, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
       "language": "Go",
-      "stars": 57233,
-      "forks": 4722,
-      "stars_period": 2117
+      "stars": 57300,
+      "forks": 4686,
+      "stars_period": 1958
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "description_ko": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에 걸쳐 모든 주제를 조사한 다음 근거 있는 요약을 생성하는 AI 에이전트 스킬",
       "language": "Python",
-      "stars": 77453,
-      "forks": 6960,
-      "stars_period": 5043
+      "stars": 77659,
+      "forks": 6971,
+      "stars_period": 4898
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "Chrome DevTools for coding agents",
       "description_ko": "코딩 에이전트를 위한 Chrome 개발자 도구",
       "language": "TypeScript",
-      "stars": 59825,
-      "forks": 4850,
-      "stars_period": 1105
+      "stars": 59865,
+      "forks": 4842,
+      "stars_period": 1061
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "description_ko": "주식 투자자 및 트레이더를 위한 Claude Code 스킬 — 시장 분석, 기술적 차트 작성, 경제 캘린더, 스크리너 및 거래 전략 개발.",
       "language": "Python",
-      "stars": 9040,
-      "forks": 1587,
-      "stars_period": 1279
+      "stars": 9116,
+      "forks": 1564,
+      "stars_period": 1220
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "description_ko": "AG-UI: 에이전트-사용자 상호작용 프로토콜. 에이전트를 프런트엔드 애플리케이션으로 가져옵니다.",
       "language": "TypeScript",
-      "stars": 22162,
-      "forks": 2189,
-      "stars_period": 1105
+      "stars": 22188,
+      "forks": 2160,
+      "stars_period": 1035
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "description_ko": "완전히 맞춤 설정이 가능하고 상담원 사용 준비가 완료된 오픈 소스 디자인 시스템",
       "language": "TypeScript",
-      "stars": 33867,
-      "forks": 2643,
-      "stars_period": 2042
+      "stars": 33935,
+      "forks": 2647,
+      "stars_period": 1803
     }
   ]
 }
