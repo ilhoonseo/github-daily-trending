@@ -1,7 +1,7 @@
 {
   "period": "daily",
-  "date": "2026-11-30",
-  "fetched_at": "2026-11-30T14:45:35+09:00",
+  "date": "2026-12-01",
+  "fetched_at": "2026-12-01T03:05:49+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
       "language": "Python",
-      "stars": 28924,
-      "forks": 2972,
-      "stars_period": 1221,
-      "stars_today": 1221
+      "stars": 29809,
+      "forks": 3035,
+      "stars_period": 1514,
+      "stars_today": 1514
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_ko": "실제로 동작하는 에이전트 스킬 프레임워크이자 소프트웨어 개발 방법론.",
       "language": "Shell",
-      "stars": 330051,
-      "forks": 29412,
-      "stars_period": 826,
-      "stars_today": 826
+      "stars": 330560,
+      "forks": 29454,
+      "stars_period": 910,
+      "stars_today": 910
     },
     {
       "rank": 3,
@@ -35,10 +35,10 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 68352,
-      "forks": 6350,
-      "stars_period": 622,
-      "stars_today": 622
+      "stars": 68688,
+      "forks": 6403,
+      "stars_period": 724,
+      "stars_today": 724
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "description_ko": "🧠 两小时从 0 训出你的 64M 大模型。2시간 만에 처음부터 나만의 64M LLM을 학습시키세요.",
       "language": "Python",
-      "stars": 73140,
-      "forks": 9659,
-      "stars_period": 353,
-      "stars_today": 353
+      "stars": 73576,
+      "forks": 9721,
+      "stars_period": 683,
+      "stars_today": 683
     },
     {
       "rank": 5,
@@ -59,22 +59,22 @@
       "description": "Cursor plugin specification and official plugins",
       "description_ko": "Cursor 플러그인 사양 및 공식 플러그인",
       "language": "TypeScript",
-      "stars": 20441,
-      "forks": 2388,
-      "stars_period": 175,
-      "stars_today": 175
+      "stars": 20567,
+      "forks": 2417,
+      "stars_period": 249,
+      "stars_today": 249
     },
     {
       "rank": 6,
       "full_name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "description_ko": "상담원을 더 스마트하게 만드는 지식 인프라. 하나의 API를 통해 550개 이상의 데이터 제공업체를 검색, 스크래핑 및 액세스하세요.",
+      "description_ko": "상담원을 더 스마트하게 만드는 지식 인프라. 하나의 API를 통해 550개 이상의 데이터 제공업체를 검색, 스크랩 및 액세스하세요.",
       "language": "TypeScript",
-      "stars": 213131,
-      "forks": 11324,
-      "stars_period": 655,
-      "stars_today": 655
+      "stars": 213581,
+      "forks": 11352,
+      "stars_period": 796,
+      "stars_today": 796
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "The official NGINX Open Source repository.",
       "description_ko": "공식 NGINX 오픈 소스 저장소.",
       "language": "C",
-      "stars": 33903,
-      "forks": 8592,
-      "stars_period": 94,
-      "stars_today": 94
+      "stars": 33979,
+      "forks": 8622,
+      "stars_period": 145,
+      "stars_today": 145
     },
     {
       "rank": 8,
@@ -95,22 +95,22 @@
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
       "description_ko": "OpenVINO™는 AI 추론을 최적화하고 배포하기 위한 오픈 소스 툴킷입니다.",
       "language": "C++",
-      "stars": 13198,
-      "forks": 3929,
-      "stars_period": 101,
-      "stars_today": 101
+      "stars": 13264,
+      "forks": 3957,
+      "stars_period": 144,
+      "stars_today": 144
     },
     {
       "rank": 9,
       "full_name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "description_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi용 편집 다이어그램 디자인. 52가지 다이어그램 유형. 독립 실행형 HTML + SVG. 그림자 없음. Mermaid slop 없음.",
+      "description_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인. 52가지 다이어그램 유형. 독립형 HTML + SVG. 그림자 없음. Mermaid slop 없음.",
       "language": "HTML",
-      "stars": 75654,
-      "forks": 5203,
-      "stars_period": 530,
-      "stars_today": 530
+      "stars": 76059,
+      "forks": 5253,
+      "stars_period": 685,
+      "stars_today": 685
     },
     {
       "rank": 10,
@@ -119,10 +119,10 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "description_ko": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에 걸쳐 모든 주제를 조사한 다음 근거 있는 요약을 생성하는 AI 에이전트 스킬",
       "language": "Python",
-      "stars": 77659,
-      "forks": 6971,
-      "stars_period": 552,
-      "stars_today": 552
+      "stars": 78048,
+      "forks": 7014,
+      "stars_period": 768,
+      "stars_today": 768
     }
   ]
 }
