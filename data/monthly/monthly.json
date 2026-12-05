@@ -1,7 +1,7 @@
 {
   "period": "monthly",
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-04T21:33:29+09:00",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T09:31:42+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
       "language": "Python",
-      "stars": 35044,
-      "forks": 3459,
-      "stars_period": 28887
+      "stars": 35300,
+      "forks": 3490,
+      "stars_period": 29974
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "description_ko": "업무 공간에서 최신 정보를 파악하고 에이전트를 관리하세요. 클릭 한 번으로 코드를 작성하고, 결정하고, 계획하고, 주석을 달고, 검토하고, 팀과 공유하고, 모든 피드백을 에이전트에게 전송할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 16452,
-      "forks": 1382,
-      "stars_period": 6555
+      "stars": 16503,
+      "forks": 1392,
+      "stars_period": 6704
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다.",
       "language": "TypeScript",
-      "stars": 16371,
-      "forks": 1892,
-      "stars_period": 7398
+      "stars": 16472,
+      "forks": 1900,
+      "stars_period": 7782
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "Public repository for Agent Skills",
       "description_ko": "에이전트 스킬 공개 저장소.",
       "language": "Python",
-      "stars": 204241,
-      "forks": 23932,
-      "stars_period": 17590
+      "stars": 204403,
+      "forks": 23952,
+      "stars_period": 17628
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "description_ko": "가상머신을 갖춘 오픈소스 Grok Bot 대안.",
       "language": "TypeScript",
-      "stars": 30474,
-      "forks": 4345,
-      "stars_period": 18938
+      "stars": 30611,
+      "forks": 4360,
+      "stars_period": 18877
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 80521,
-      "forks": 7469,
-      "stars_period": 14019
+      "stars": 80679,
+      "forks": 7491,
+      "stars_period": 14334
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 70840,
-      "forks": 6670,
-      "stars_period": 12917
+      "stars": 70979,
+      "forks": 6686,
+      "stars_period": 12922
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 89065,
-      "forks": 15401,
-      "stars_period": 45414
+      "stars": 89482,
+      "forks": 15459,
+      "stars_period": 44283
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "Hunt down social media accounts by username across social networks",
       "description_ko": "소셜 네트워크 전반에 걸쳐 사용자 이름으로 소셜 미디어 계정을 추적합니다.",
       "language": "Python",
-      "stars": 120946,
-      "forks": 13725,
-      "stars_period": 25668
+      "stars": 121075,
+      "forks": 13734,
+      "stars_period": 25867
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 45392,
-      "forks": 8493,
-      "stars_period": 6410
+      "stars": 45491,
+      "forks": 8589,
+      "stars_period": 6402
     }
   ]
 }

@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T09:31:42+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
+      "language": "Shell",
+      "stars": 339524,
+      "forks": 28695,
+      "stars_period": 694,
+      "stars_today": 694
+    },
+    {
+      "rank": 2,
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "description_ko": "Bitcoin Core 통합/스테이징 트리",
+      "language": "C++",
+      "stars": 91026,
+      "forks": 39527,
+      "stars_period": 49,
+      "stars_today": 49
+    },
+    {
+      "rank": 3,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "description_ko": "생성형 UI를 위한 개방형 표준",
+      "language": "TypeScript",
+      "stars": 17181,
+      "forks": 1196,
+      "stars_period": 231,
+      "stars_today": 231
+    },
+    {
+      "rank": 4,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "description_ko": "",
+      "language": "Python",
+      "stars": 20408,
+      "forks": 2953,
+      "stars_period": 297,
+      "stars_today": 297
+    },
+    {
+      "rank": 5,
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "description_ko": "🎓 컴퓨터 과학 분야의 독학 교육을 위한 경로!",
+      "language": null,
+      "stars": 21310,
+      "forks": 1735,
+      "stars_period": 59,
+      "stars_today": 59
+    },
+    {
+      "rank": 6,
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "description_ko": "Android 및 Linux용 경량 LXC 유사 컨테이너 런타임. 성능 저하 없이 전체 Linux 배포판을 네이티브로 실행하세요.",
+      "language": "Kotlin",
+      "stars": 3072,
+      "forks": 357,
+      "stars_period": 135,
+      "stars_today": 135
+    },
+    {
+      "rank": 7,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
+      "language": "TypeScript",
+      "stars": 31348,
+      "forks": 2566,
+      "stars_period": 66,
+      "stars_today": 66
+    },
+    {
+      "rank": 8,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "description_ko": "Cursor 플러그인 사양 및 공식 플러그인",
+      "language": "TypeScript",
+      "stars": 21648,
+      "forks": 2623,
+      "stars_period": 279,
+      "stars_today": 279
+    },
+    {
+      "rank": 9,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "description_ko": "코딩 에이전트를 위한 Chrome 개발자 도구",
+      "language": "TypeScript",
+      "stars": 60597,
+      "forks": 4902,
+      "stars_period": 158,
+      "stars_today": 158
+    },
+    {
+      "rank": 10,
+      "full_name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "description_ko": "TradingAgents: 에이전트 금융 연구를 향하여",
+      "language": "TypeScript",
+      "stars": 125098,
+      "forks": 23919,
+      "stars_period": 215,
+      "stars_today": 215
+    }
+  ]
+}
