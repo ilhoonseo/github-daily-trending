@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-07",
-  "fetched_at": "2026-12-07T00:03:46+09:00",
+  "fetched_at": "2026-12-07T08:49:57+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_ko": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
       "language": "C++",
-      "stars": 52985,
-      "forks": 6101,
+      "stars": 53759,
+      "forks": 6202,
       "stars_period": 1171,
       "stars_today": 1171
     },
@@ -23,8 +23,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "description_ko": "Bitcoin Core 통합/스테이징 트리",
       "language": "C++",
-      "stars": 91496,
-      "forks": 39678,
+      "stars": 91681,
+      "forks": 39717,
       "stars_period": 276,
       "stars_today": 276
     },
@@ -35,10 +35,10 @@
       "description": "",
       "description_ko": "",
       "language": "Python",
-      "stars": 21150,
-      "forks": 3065,
-      "stars_period": 423,
-      "stars_today": 423
+      "stars": 21336,
+      "forks": 3120,
+      "stars_period": 498,
+      "stars_today": 498
     },
     {
       "rank": 4,
@@ -47,46 +47,46 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "description_ko": "Apple Silicon용 지속적 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
       "language": "Python",
-      "stars": 24641,
-      "forks": 2372,
+      "stars": 24749,
+      "forks": 2423,
       "stars_period": 307,
       "stars_today": 307
     },
     {
       "rank": 5,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+      "language": "C++",
+      "stars": 3391,
+      "forks": 611,
+      "stars_period": 304,
+      "stars_today": 304
+    },
+    {
+      "rank": 6,
       "full_name": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
       "language": "TypeScript",
-      "stars": 32354,
-      "forks": 2749,
+      "stars": 32564,
+      "forks": 2793,
       "stars_period": 702,
       "stars_today": 702
     },
     {
-      "rank": 6,
+      "rank": 7,
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "description_ko": "코딩 에이전트를 위한 Chrome 개발자 도구",
       "language": "TypeScript",
-      "stars": 61214,
-      "forks": 5059,
+      "stars": 61325,
+      "forks": 5093,
       "stars_period": 405,
       "stars_today": 405
-    },
-    {
-      "rank": 7,
-      "full_name": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "description_ko": "오픈소스, 완전 로컬 실행되는 ElevenLabs 대안. 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 646개 언어 오디오북 제작이 가능하다.",
-      "language": "Python",
-      "stars": 124010,
-      "forks": 13906,
-      "stars_period": 756,
-      "stars_today": 756
     },
     {
       "rank": 8,
@@ -95,8 +95,8 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "description_ko": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
       "language": "Python",
-      "stars": 6802,
-      "forks": 578,
+      "stars": 7253,
+      "forks": 634,
       "stars_period": 2810,
       "stars_today": 2810
     },
@@ -107,8 +107,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "description_ko": "LLM 및 확산 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
       "language": "Python",
-      "stars": 81494,
-      "forks": 7693,
+      "stars": 81648,
+      "forks": 7729,
       "stars_period": 476,
       "stars_today": 476
     },
@@ -119,8 +119,8 @@
       "description": "The Open Standard for Generative UI",
       "description_ko": "생성형 UI를 위한 개방형 표준",
       "language": "TypeScript",
-      "stars": 18864,
-      "forks": 1368,
+      "stars": 19251,
+      "forks": 1422,
       "stars_period": 1055,
       "stars_today": 1055
     }

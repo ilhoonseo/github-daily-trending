@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-12-07",
-  "fetched_at": "2026-12-07T00:03:46+09:00",
+  "fetched_at": "2026-12-07T08:49:57+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "",
       "description_ko": "",
       "language": "Lean",
-      "stars": 2090,
-      "forks": 269,
+      "stars": 2122,
+      "forks": 271,
       "stars_period": 864
     },
     {
@@ -22,8 +22,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 135516,
-      "forks": 14876,
+      "stars": 135761,
+      "forks": 14898,
       "stars_period": 4625
     },
     {
@@ -33,8 +33,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 45876,
-      "forks": 8859,
+      "stars": 46017,
+      "forks": 8934,
       "stars_period": 2158
     },
     {
@@ -44,8 +44,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 81302,
-      "forks": 7562,
+      "stars": 81442,
+      "forks": 7577,
       "stars_period": 4425
     },
     {
@@ -55,8 +55,8 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "description_ko": "AutoClip｜오픈 소스 OpusClip 대안 — 로컬 우선 AI 클리핑 및 MCP 서버, 구독료 없음. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": 22529,
-      "forks": 3124,
+      "stars": 22634,
+      "forks": 3128,
       "stars_period": 4478
     },
     {
@@ -66,8 +66,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 159615,
-      "forks": 10299,
+      "stars": 160126,
+      "forks": 10322,
       "stars_period": 14537
     },
     {
@@ -77,8 +77,8 @@
       "description": "The Open Standard for Generative UI",
       "description_ko": "생성형 UI를 위한 개방형 표준",
       "language": "TypeScript",
-      "stars": 18864,
-      "forks": 1368,
+      "stars": 19251,
+      "forks": 1422,
       "stars_period": 2111
     },
     {
@@ -88,8 +88,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
       "language": "Python",
-      "stars": 35756,
-      "forks": 3534,
+      "stars": 35888,
+      "forks": 3547,
       "stars_period": 8163
     },
     {
@@ -99,8 +99,8 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "description_ko": "웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
-      "stars": 11995,
-      "forks": 1333,
+      "stars": 12058,
+      "forks": 1339,
       "stars_period": 2930
     },
     {
@@ -110,8 +110,8 @@
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "description_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인. 54가지 다이어그램 유형. 독립형 HTML + SVG. 그림자가 없습니다. Mermaid slop이 없습니다.",
       "language": "HTML",
-      "stars": 79790,
-      "forks": 5607,
+      "stars": 79894,
+      "forks": 5611,
       "stars_period": 4816
     }
   ]
