@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-06",
-  "fetched_at": "2026-12-06T08:43:56+09:00",
+  "fetched_at": "2026-12-06T14:25:39+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "description_ko": "업무 공간에서 최신 정보를 파악하고 에이전트를 관리하세요. 클릭 한 번으로 코드를 설계하고, 결정하고, 계획하고, 주석을 달고, 검토하고, 팀과 공유하고, 모든 피드백을 에이전트에게 전송할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 16610,
-      "forks": 1437,
-      "stars_period": 6704
+      "stars": 16638,
+      "forks": 1439,
+      "stars_period": 6788
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다.",
       "language": "TypeScript",
-      "stars": 16705,
-      "forks": 1920,
-      "stars_period": 7782
+      "stars": 16776,
+      "forks": 1927,
+      "stars_period": 8026
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "Public repository for Agent Skills",
       "description_ko": "에이전트 스킬 공개 저장소.",
       "language": "Python",
-      "stars": 204758,
-      "forks": 24008,
-      "stars_period": 17628
+      "stars": 204837,
+      "forks": 24016,
+      "stars_period": 17641
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 81060,
-      "forks": 7527,
-      "stars_period": 14334
+      "stars": 81132,
+      "forks": 7540,
+      "stars_period": 14560
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71265,
-      "forks": 6722,
-      "stars_period": 12922
+      "stars": 71320,
+      "forks": 6730,
+      "stars_period": 13168
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 45708,
-      "forks": 8746,
-      "stars_period": 6402
+      "stars": 45747,
+      "forks": 8774,
+      "stars_period": 6332
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 90272,
-      "forks": 15567,
-      "stars_period": 44283
+      "stars": 90452,
+      "forks": 15596,
+      "stars_period": 43200
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "description_ko": "코딩 에이전트를 위한 로컬 동영상 편집기: Claude Code, Cursor 및 Codex용 기계 판독 가능 계약 및 MCP 서버가 포함된 41개의 FFmpeg 도구. 자르기, 자막, 리프레임, 음량, 플랫폼 내보내기. 클라우드 없음, API 키 없음.",
       "language": "Python",
-      "stars": 14497,
+      "stars": 14550,
       "forks": 1132,
-      "stars_period": 9734
+      "stars_period": 9887
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "description_ko": "가상머신을 갖춘 오픈소스 Grok Bot 대안.",
       "language": "TypeScript",
-      "stars": 30835,
-      "forks": 4389,
-      "stars_period": 18877
+      "stars": 30883,
+      "forks": 4393,
+      "stars_period": 18546
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "Hunt down social media accounts by username across social networks",
       "description_ko": "소셜 네트워크 전반에 걸쳐 사용자 이름으로 소셜 미디어 계정 추적",
       "language": "Python",
-      "stars": 121325,
-      "forks": 13756,
-      "stars_period": 25867
+      "stars": 121393,
+      "forks": 13762,
+      "stars_period": 25862
     }
   ]
 }
