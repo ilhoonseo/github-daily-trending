@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-07",
-  "fetched_at": "2026-12-07T08:49:57+09:00",
+  "fetched_at": "2026-12-07T14:48:05+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_ko": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
       "language": "C++",
-      "stars": 53759,
-      "forks": 6202,
-      "stars_period": 1171,
-      "stars_today": 1171
+      "stars": 54602,
+      "forks": 6306,
+      "stars_period": 1170,
+      "stars_today": 1170
     },
     {
       "rank": 2,
@@ -23,8 +23,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "description_ko": "Bitcoin Core 통합/스테이징 트리",
       "language": "C++",
-      "stars": 91681,
-      "forks": 39717,
+      "stars": 91820,
+      "forks": 39749,
       "stars_period": 276,
       "stars_today": 276
     },
@@ -35,10 +35,10 @@
       "description": "",
       "description_ko": "",
       "language": "Python",
-      "stars": 21336,
-      "forks": 3120,
-      "stars_period": 498,
-      "stars_today": 498
+      "stars": 21552,
+      "forks": 3171,
+      "stars_period": 427,
+      "stars_today": 427
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "description_ko": "Apple Silicon용 지속적 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
       "language": "Python",
-      "stars": 24749,
-      "forks": 2423,
-      "stars_period": 307,
-      "stars_today": 307
+      "stars": 24820,
+      "forks": 2454,
+      "stars_period": 306,
+      "stars_today": 306
     },
     {
       "rank": 5,
@@ -59,8 +59,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 3391,
-      "forks": 611,
+      "stars": 3563,
+      "forks": 660,
       "stars_period": 304,
       "stars_today": 304
     },
@@ -71,8 +71,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
       "language": "TypeScript",
-      "stars": 32564,
-      "forks": 2793,
+      "stars": 32700,
+      "forks": 2829,
       "stars_period": 702,
       "stars_today": 702
     },
@@ -83,8 +83,8 @@
       "description": "Chrome DevTools for coding agents",
       "description_ko": "코딩 에이전트를 위한 Chrome 개발자 도구",
       "language": "TypeScript",
-      "stars": 61325,
-      "forks": 5093,
+      "stars": 61447,
+      "forks": 5127,
       "stars_period": 405,
       "stars_today": 405
     },
@@ -95,10 +95,10 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "description_ko": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
       "language": "Python",
-      "stars": 7253,
-      "forks": 634,
-      "stars_period": 2810,
-      "stars_today": 2810
+      "stars": 7577,
+      "forks": 675,
+      "stars_period": 2723,
+      "stars_today": 2723
     },
     {
       "rank": 9,
@@ -107,8 +107,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "description_ko": "LLM 및 확산 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
       "language": "Python",
-      "stars": 81648,
-      "forks": 7729,
+      "stars": 81773,
+      "forks": 7765,
       "stars_period": 476,
       "stars_today": 476
     },
@@ -119,10 +119,10 @@
       "description": "The Open Standard for Generative UI",
       "description_ko": "생성형 UI를 위한 개방형 표준",
       "language": "TypeScript",
-      "stars": 19251,
-      "forks": 1422,
-      "stars_period": 1055,
-      "stars_today": 1055
+      "stars": 19602,
+      "forks": 1474,
+      "stars_period": 1056,
+      "stars_today": 1056
     }
   ]
 }
