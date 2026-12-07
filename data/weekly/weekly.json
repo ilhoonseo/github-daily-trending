@@ -1,7 +1,7 @@
 {
   "period": "weekly",
-  "date": "2026-12-07",
-  "fetched_at": "2026-12-07T14:48:05+09:00",
+  "date": "2026-12-08",
+  "fetched_at": "2026-12-08T03:11:55+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "",
       "description_ko": "",
       "language": "Lean",
-      "stars": 2154,
-      "forks": 278,
+      "stars": 2211,
+      "forks": 281,
       "stars_period": 949
     },
     {
@@ -22,97 +22,97 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 136049,
-      "forks": 14921,
+      "stars": 136653,
+      "forks": 14966,
       "stars_period": 5939
     },
     {
       "rank": 3,
-      "full_name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
-      "language": "Python",
-      "stars": 46110,
-      "forks": 8996,
-      "stars_period": 2057
-    },
-    {
-      "rank": 4,
-      "full_name": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
-      "language": "Python",
-      "stars": 81566,
-      "forks": 7587,
-      "stars_period": 4233
-    },
-    {
-      "rank": 5,
-      "full_name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "description_ko": "AutoClip｜오픈 소스 OpusClip 대안 — 로컬 우선 AI 클리핑 및 MCP 서버, 구독료 없음. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars": 22777,
-      "forks": 3133,
-      "stars_period": 4162
-    },
-    {
-      "rank": 6,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
-      "language": "TypeScript",
-      "stars": 161068,
-      "forks": 10372,
-      "stars_period": 15240
-    },
-    {
-      "rank": 7,
       "full_name": "thesysdev/openui",
       "url": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "description_ko": "생성형 UI를 위한 개방형 표준",
       "language": "TypeScript",
-      "stars": 19602,
-      "forks": 1474,
+      "stars": 20346,
+      "forks": 1551,
       "stars_period": 3232
     },
     {
-      "rank": 8,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
-      "language": "Python",
-      "stars": 35996,
-      "forks": 3558,
-      "stars_period": 7983
+      "rank": 4,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 봇 플릿을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+      "language": "TypeScript",
+      "stars": 162857,
+      "forks": 10470,
+      "stars_period": 15240
     },
     {
-      "rank": 9,
+      "rank": 5,
+      "full_name": "p-e-w/heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
+      "language": "Python",
+      "stars": 46244,
+      "forks": 9112,
+      "stars_period": 2057
+    },
+    {
+      "rank": 6,
       "full_name": "kunkundi/crossdesk",
       "url": "https://github.com/kunkundi/crossdesk",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "description_ko": "웹 클라이언트 액세스를 지원하는 경량의 크로스 플랫폼 원격 데스크톱 소프트웨어 | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "description_ko": "웹 클라이언트 액세스를 지원하는 가벼운 크로스 플랫폼 원격 데스크톱 소프트웨어 | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
-      "stars": 12145,
-      "forks": 1349,
+      "stars": 12347,
+      "forks": 1371,
       "stars_period": 2822
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "full_name": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "description_ko": "AutoClip｜오픈 소스 OpusClip 대안 — 로컬 우선 AI 클리핑 및 MCP 서버, 구독료 없음. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "language": "Python",
+      "stars": 22961,
+      "forks": 3075,
+      "stars_period": 4162
+    },
+    {
+      "rank": 8,
+      "full_name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
+      "language": "Python",
+      "stars": 81835,
+      "forks": 7548,
+      "stars_period": 4233
+    },
+    {
+      "rank": 9,
       "full_name": "cathrynlavery/diagram-design",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "description_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인. 54가지 다이어그램 유형. 독립형 HTML + SVG. 그림자가 없습니다. Mermaid slop이 없습니다.",
+      "description_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 편집 다이어그램 디자인. 54가지 다이어그램 유형. 독립형 HTML + SVG. 그림자 없음. Mermaid slop 없음.",
       "language": "HTML",
-      "stars": 80020,
-      "forks": 5616,
+      "stars": 80275,
+      "forks": 5566,
       "stars_period": 4658
+    },
+    {
+      "rank": 10,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+      "language": "C++",
+      "stars": 3922,
+      "forks": 732,
+      "stars_period": 973
     }
   ]
 }
