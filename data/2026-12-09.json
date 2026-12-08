@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T07:57:26+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "description_ko": "코딩 에이전트를 위한 Chrome 개발자 도구",
+      "language": "TypeScript",
+      "stars": 62205,
+      "forks": 5248,
+      "stars_period": 400,
+      "stars_today": 400
+    },
+    {
+      "rank": 2,
+      "full_name": "helm/helm",
+      "url": "https://github.com/helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "description_ko": "Kubernetes 패키지 관리자",
+      "language": "Go",
+      "stars": 30713,
+      "forks": 7990,
+      "stars_period": 60,
+      "stars_today": 60
+    },
+    {
+      "rank": 3,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "description_ko": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
+      "language": "Python",
+      "stars": 9978,
+      "forks": 968,
+      "stars_period": 1704,
+      "stars_today": 1704
+    },
+    {
+      "rank": 4,
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "description_ko": "🌊 오리지널 에이전트 하네스. 지능형 멀티플레이어 스웜을 배포하고, 자율 워크플로를 조율하며, 대화형 AI 시스템을 구축하세요. 적응형 메모리, 자가 학습 지능, 연합, 벡터 RAG 통합, 네이티브 Claude Code / Codex / Hermes 및 그 외 다양한 기능이 통합되어 있습니다.",
+      "language": "TypeScript",
+      "stars": 83370,
+      "forks": 9858,
+      "stars_period": 222,
+      "stars_today": 222
+    },
+    {
+      "rank": 5,
+      "full_name": "prettier/prettier",
+      "url": "https://github.com/prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "description_ko": "Prettier는 고집스러운 코드 포매터입니다.",
+      "language": "JavaScript",
+      "stars": 52647,
+      "forks": 5119,
+      "stars_period": 17,
+      "stars_today": 17
+    },
+    {
+      "rank": 6,
+      "full_name": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "description_ko": "Kubernetes를 위한 개방형 및 확장 가능한 지속적 전달 솔루션. GitOps Toolkit 기반.",
+      "language": "Go",
+      "stars": 8677,
+      "forks": 865,
+      "stars_period": 58,
+      "stars_today": 58
+    },
+    {
+      "rank": 7,
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "description_ko": "AI 엔지니어링을 배워보세요! 배워보세요. 만들어 보세요. 다른 사람들에게 제공하세요.",
+      "language": "Python",
+      "stars": 82357,
+      "forks": 14891,
+      "stars_period": 219,
+      "stars_today": 219
+    },
+    {
+      "rank": 8,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "description_ko": "생성형 UI를 위한 개방형 표준",
+      "language": "TypeScript",
+      "stars": 21485,
+      "forks": 1684,
+      "stars_period": 1182,
+      "stars_today": 1182
+    },
+    {
+      "rank": 9,
+      "full_name": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "description_ko": "무료 및 오픈 소스, 분산형, RESTful 검색 엔진",
+      "language": "Java",
+      "stars": 79080,
+      "forks": 26175,
+      "stars_period": 71,
+      "stars_today": 71
+    },
+    {
+      "rank": 10,
+      "full_name": "nodejs/node",
+      "url": "https://github.com/nodejs/node",
+      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "description_ko": "Node.js JavaScript 런타임 ✨🐢🚀✨",
+      "language": "JavaScript",
+      "stars": 123734,
+      "forks": 37997,
+      "stars_period": 79,
+      "stars_today": 79
+    }
+  ]
+}
