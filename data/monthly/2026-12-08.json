@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-08",
-  "fetched_at": "2026-12-08T03:11:55+09:00",
+  "fetched_at": "2026-12-08T18:28:45+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 85개의 스킬, 16개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
       "language": "Python",
-      "stars": 36227,
-      "forks": 3506,
-      "stars_period": 30664
+      "stars": 36517,
+      "forks": 3455,
+      "stars_period": 31033
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 오픈 표준을 따릅니다.",
       "language": "TypeScript",
-      "stars": 17153,
-      "forks": 1883,
-      "stars_period": 8309
+      "stars": 17267,
+      "forks": 1815,
+      "stars_period": 8521
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "description_ko": "업무 공간에서 최신 정보를 파악하고 에이전트를 관리하세요. 클릭 한 번으로 코드를 작성하고, 결정하고, 계획하고, 주석을 달고, 검토하고, 팀과 공유하고, 모든 피드백을 에이전트에게 전송할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 16836,
-      "forks": 1433,
-      "stars_period": 6904
+      "stars": 16914,
+      "forks": 1402,
+      "stars_period": 7015
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "Public repository for Agent Skills",
       "description_ko": "에이전트 스킬 공개 저장소.",
       "language": "Python",
-      "stars": 205453,
-      "forks": 24077,
-      "stars_period": 17647
+      "stars": 205692,
+      "forks": 24098,
+      "stars_period": 17676
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 81835,
-      "forks": 7548,
-      "stars_period": 14858
+      "stars": 82133,
+      "forks": 7494,
+      "stars_period": 15187
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 71710,
-      "forks": 6687,
-      "stars_period": 13363
+      "stars": 71862,
+      "forks": 6642,
+      "stars_period": 13558
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 46244,
-      "forks": 9112,
-      "stars_period": 6385
+      "stars": 46333,
+      "forks": 9185,
+      "stars_period": 6560
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "description_ko": "코딩 에이전트를 위한 로컬 동영상 편집기: Claude Code, Cursor 및 Codex용 기계 판독 가능 계약 및 MCP 서버가 포함된 41개의 FFmpeg 도구. 자르기, 자막, 리프레임, 음량, 플랫폼 내보내기. 클라우드도, API 키도 필요 없습니다.",
       "language": "Python",
-      "stars": 14954,
-      "forks": 1155,
-      "stars_period": 10064
+      "stars": 15089,
+      "forks": 1151,
+      "stars_period": 10248
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 92150,
-      "forks": 15802,
-      "stars_period": 42374
+      "stars": 92878,
+      "forks": 15891,
+      "stars_period": 42034
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "description_ko": "주식 투자자 및 트레이더를 위한 Claude Code 스킬 — 시장 분석, 기술적 차트 작성, 경제 캘린더, 스크리너 및 거래 전략 개발.",
       "language": "Python",
-      "stars": 10152,
-      "forks": 1556,
-      "stars_period": 6372
+      "stars": 10219,
+      "forks": 1537,
+      "stars_period": 6495
     }
   ]
 }

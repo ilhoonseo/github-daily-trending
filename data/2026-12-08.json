@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-08",
-  "fetched_at": "2026-12-08T03:11:55+09:00",
+  "fetched_at": "2026-12-08T18:28:45+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "description_ko": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
       "language": "Python",
-      "stars": 8401,
-      "forks": 762,
-      "stars_period": 1292,
-      "stars_today": 1292
+      "stars": 9444,
+      "forks": 884,
+      "stars_period": 1293,
+      "stars_today": 1293
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_ko": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
       "language": "C++",
-      "stars": 55870,
-      "forks": 6451,
-      "stars_period": 2847,
-      "stars_today": 2847
+      "stars": 57033,
+      "forks": 6608,
+      "stars_period": 2852,
+      "stars_today": 2852
     },
     {
       "rank": 3,
@@ -35,8 +35,8 @@
       "description": "Bitcoin Core integration/staging tree",
       "description_ko": "Bitcoin Core 통합/스테이징 트리",
       "language": "C++",
-      "stars": 92018,
-      "forks": 39811,
+      "stars": 92165,
+      "forks": 39890,
       "stars_period": 573,
       "stars_today": 573
     },
@@ -47,8 +47,8 @@
       "description": "The Open Standard for Generative UI",
       "description_ko": "생성형 UI를 위한 개방형 표준",
       "language": "TypeScript",
-      "stars": 20346,
-      "forks": 1551,
+      "stars": 21067,
+      "forks": 1649,
       "stars_period": 1306,
       "stars_today": 1306
     },
@@ -59,8 +59,8 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
       "language": "TypeScript",
-      "stars": 32972,
-      "forks": 2869,
+      "stars": 33246,
+      "forks": 2946,
       "stars_period": 582,
       "stars_today": 582
     },
@@ -71,10 +71,10 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 3922,
-      "forks": 732,
-      "stars_period": 304,
-      "stars_today": 304
+      "stars": 4294,
+      "forks": 824,
+      "stars_period": 523,
+      "stars_today": 523
     },
     {
       "rank": 7,
@@ -83,8 +83,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
       "language": "Rust",
-      "stars": 11492,
-      "forks": 881,
+      "stars": 12273,
+      "forks": 1012,
       "stars_period": 1026,
       "stars_today": 1026
     },
@@ -95,8 +95,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "description_ko": "LLM 및 확산 모델을 실행하고 학습하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
       "language": "Python",
-      "stars": 82019,
-      "forks": 7813,
+      "stars": 82310,
+      "forks": 7909,
       "stars_period": 483,
       "stars_today": 483
     },
@@ -107,8 +107,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "description_ko": "Apple Silicon용 지속적 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
       "language": "Python",
-      "stars": 24973,
-      "forks": 2491,
+      "stars": 25087,
+      "forks": 2581,
       "stars_period": 305,
       "stars_today": 305
     },
@@ -119,10 +119,10 @@
       "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
       "description_ko": "엄선된 최고의 원격 근무 일자리 및 자료 목록. https://github.com/vinta/awesome-python에서 영감을 얻었습니다.",
       "language": null,
-      "stars": 53990,
-      "forks": 5202,
-      "stars_period": 1076,
-      "stars_today": 1076
+      "stars": 54853,
+      "forks": 5322,
+      "stars_period": 1780,
+      "stars_today": 1780
     }
   ]
 }
