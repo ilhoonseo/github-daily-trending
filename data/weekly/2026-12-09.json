@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-12-09",
-  "fetched_at": "2026-12-09T07:57:26+09:00",
+  "fetched_at": "2026-12-09T18:07:12+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 드롭하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 137491,
-      "forks": 15021,
-      "stars_period": 6680
+      "stars": 137815,
+      "forks": 15051,
+      "stars_period": 7273
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "",
       "description_ko": "",
       "language": "Lean",
-      "stars": 2311,
-      "forks": 288,
-      "stars_period": 1039
+      "stars": 2342,
+      "forks": 291,
+      "stars_period": 804
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 46431,
-      "forks": 9243,
-      "stars_period": 2245
+      "stars": 46493,
+      "forks": 9290,
+      "stars_period": 1942
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 4562,
-      "forks": 914,
-      "stars_period": 1296
+      "stars": 4801,
+      "forks": 943,
+      "stars_period": 1879
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 166324,
-      "forks": 10694,
-      "stars_period": 15894
+      "stars": 167927,
+      "forks": 10792,
+      "stars_period": 17137
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "",
       "description_ko": "",
       "language": "Python",
-      "stars": 22146,
-      "forks": 3281,
-      "stars_period": 2146
+      "stars": 22357,
+      "forks": 3302,
+      "stars_period": 2300
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
       "language": "Rust",
-      "stars": 12987,
-      "forks": 1091,
-      "stars_period": 2079
+      "stars": 13808,
+      "forks": 1163,
+      "stars_period": 3172
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "description_ko": "Bitcoin Core 통합/스테이징 트리",
       "language": "C++",
-      "stars": 92220,
-      "forks": 39851,
-      "stars_period": 1243
+      "stars": 92238,
+      "forks": 39859,
+      "stars_period": 1486
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "description_ko": "Apple Silicon용 지속적인 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
       "language": "Python",
-      "stars": 25157,
-      "forks": 2594,
-      "stars_period": 867
+      "stars": 25210,
+      "forks": 2606,
+      "stars_period": 1007
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 82377,
-      "forks": 7484,
-      "stars_period": 3959
+      "stars": 82572,
+      "forks": 7497,
+      "stars_period": 3692
     }
   ]
 }
