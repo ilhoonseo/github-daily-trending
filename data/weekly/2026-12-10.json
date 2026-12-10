@@ -1,0 +1,118 @@
+{
+  "period": "weekly",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T11:10:47+09:00",
+  "source": "https://github.com/trending?since=weekly",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "description_ko": "생성형 UI를 위한 개방형 표준",
+      "language": "TypeScript",
+      "stars": 22098,
+      "forks": 1727,
+      "stars_period": 6157
+    },
+    {
+      "rank": 2,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 드롭하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+      "language": null,
+      "stars": 138196,
+      "forks": 15079,
+      "stars_period": 7360
+    },
+    {
+      "rank": 3,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서도 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+      "language": "Rust",
+      "stars": 14921,
+      "forks": 1255,
+      "stars_period": 4609
+    },
+    {
+      "rank": 4,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+      "language": "C++",
+      "stars": 5145,
+      "forks": 987,
+      "stars_period": 2308
+    },
+    {
+      "rank": 5,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "description_ko": "",
+      "language": "Python",
+      "stars": 22581,
+      "forks": 3325,
+      "stars_period": 2660
+    },
+    {
+      "rank": 6,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_ko": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac에서 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+      "language": "C++",
+      "stars": 58922,
+      "forks": 6816,
+      "stars_period": 8593
+    },
+    {
+      "rank": 7,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+      "language": "TypeScript",
+      "stars": 169653,
+      "forks": 10897,
+      "stars_period": 17969
+    },
+    {
+      "rank": 8,
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description_ko": "Apple Silicon용 지속적 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
+      "language": "Python",
+      "stars": 25286,
+      "forks": 2617,
+      "stars_period": 1097
+    },
+    {
+      "rank": 9,
+      "full_name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "description_ko": "Bitcoin Core 통합/스테이징 트리",
+      "language": "C++",
+      "stars": 92278,
+      "forks": 39868,
+      "stars_period": 1541
+    },
+    {
+      "rank": 10,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
+      "language": "TypeScript",
+      "stars": 33532,
+      "forks": 2922,
+      "stars_period": 2562
+    }
+  ]
+}

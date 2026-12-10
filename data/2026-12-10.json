@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T11:10:47+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서도 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+      "language": "Rust",
+      "stars": 14921,
+      "forks": 1255,
+      "stars_period": 1598,
+      "stars_today": 1598
+    },
+    {
+      "rank": 2,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
+      "language": "Python",
+      "stars": 10003,
+      "forks": 1891,
+      "stars_period": 601,
+      "stars_today": 601
+    },
+    {
+      "rank": 3,
+      "full_name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description_ko": "LLM 및 확산 모델을 실행하고 훈련하기 위한 로컬 UI. GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX 등을 지원합니다.",
+      "language": "Python",
+      "stars": 82899,
+      "forks": 7974,
+      "stars_period": 344,
+      "stars_today": 344
+    },
+    {
+      "rank": 4,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "description_ko": "Hindsight: 학습하는 상담원 메모리",
+      "language": "Python",
+      "stars": 68421,
+      "forks": 8225,
+      "stars_period": 1573,
+      "stars_today": 1573
+    },
+    {
+      "rank": 5,
+      "full_name": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "description_ko": "🌊 오리지널 에이전트 하네스. 지능형 멀티플레이어 스웜을 배포하고, 자율 워크플로를 조율하며, 대화형 AI 시스템을 구축하세요. 적응형 메모리, 자기 학습 지능, 연합, 벡터 RAG 통합, 네이티브 Claude Code / Codex / Hermes 및 그 외 다양한 기능이 통합되어 있습니다.",
+      "language": "TypeScript",
+      "stars": 83827,
+      "forks": 9888,
+      "stars_period": 465,
+      "stars_today": 465
+    },
+    {
+      "rank": 6,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "도구 출력을 코딩 에이전트의 컨텍스트 창에서 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 텔레메트리 없음.",
+      "language": "JavaScript",
+      "stars": 35425,
+      "forks": 2441,
+      "stars_period": 114,
+      "stars_today": 114
+    },
+    {
+      "rank": 7,
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "description_ko": "데스크톱용 올인원 로컬 AI 스튜디오: 채팅, 이미지 및 동영상 생성, 코딩 에이전트를 하나의 무료 오픈 소스 앱에서 이용할 수 있습니다. Windows 및 Linux. Docker, 터미널, 클라우드가 필요하지 않습니다.",
+      "language": "TypeScript",
+      "stars": 6397,
+      "forks": 953,
+      "stars_period": 504,
+      "stars_today": 504
+    },
+    {
+      "rank": 8,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "description_ko": "에이전트 IM 봇 구축을 위한 프로덕션급 플랫폼 - 生产级多平台智能机器人开发平台/ 에이전트, 지식베이스 오케스트레이션, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix용 봇(예: ChatGPT(GPT)와 통합), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes 에이전트, deerflow",
+      "language": "Python",
+      "stars": 20673,
+      "forks": 1945,
+      "stars_period": 265,
+      "stars_today": 265
+    },
+    {
+      "rank": 9,
+      "full_name": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "description_ko": "Sellbird(이전 명칭: Harvey): Claude 또는 ChatGPT 플랜에서 실행되는 오픈 소스 아웃리치 플랫폼입니다. 기업과 의사 결정자를 찾고, 이메일을 확인하고, 개인적인 콜드 이메일을 작성하고, 이를 전송하고, 회신을 처리합니다.",
+      "language": "Python",
+      "stars": 9845,
+      "forks": 2012,
+      "stars_period": 264,
+      "stars_today": 264
+    },
+    {
+      "rank": 10,
+      "full_name": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "description": "Complete container management platform",
+      "description_ko": "완벽한 컨테이너 관리 플랫폼",
+      "language": "Go",
+      "stars": 26384,
+      "forks": 3279,
+      "stars_period": 169,
+      "stars_today": 169
+    }
+  ]
+}
