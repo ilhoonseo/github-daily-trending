@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-11",
-  "fetched_at": "2026-12-11T06:50:58+09:00",
+  "fetched_at": "2026-12-11T22:16:42+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_ko": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 36430,
-      "forks": 13220,
-      "stars_period": 33995
+      "stars": 37514,
+      "forks": 13572,
+      "stars_period": 34521
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 37342,
-      "forks": 3489,
-      "stars_period": 31784
+      "stars": 37492,
+      "forks": 3513,
+      "stars_period": 32111
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 17719,
-      "forks": 1824,
-      "stars_period": 8912
+      "stars": 17807,
+      "forks": 1828,
+      "stars_period": 9074
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "description_ko": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "stars": 17147,
-      "forks": 1399,
-      "stars_period": 7184
+      "stars": 17187,
+      "forks": 1403,
+      "stars_period": 7241
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 83206,
-      "forks": 7551,
-      "stars_period": 15941
+      "stars": 83424,
+      "forks": 7575,
+      "stars_period": 16266
     },
     {
       "rank": 6,
@@ -66,31 +66,31 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 46674,
-      "forks": 9449,
-      "stars_period": 6628
+      "stars": 46741,
+      "forks": 9516,
+      "stars_period": 6655
     },
     {
       "rank": 7,
-      "full_name": "lemomo-ai/lemo-opuscar",
-      "url": "https://github.com/lemomo-ai/lemo-opuscar",
-      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "description_ko": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-      "language": "JavaScript",
-      "stars": 27884,
-      "forks": 3719,
-      "stars_period": 13551
-    },
-    {
-      "rank": 8,
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 72491,
-      "forks": 6688,
-      "stars_period": 13954
+      "stars": 72666,
+      "forks": 6701,
+      "stars_period": 14158
+    },
+    {
+      "rank": 8,
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "description_ko": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "stars": 28222,
+      "forks": 3759,
+      "stars_period": 13554
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "description_ko": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 15745,
-      "forks": 1202,
-      "stars_period": 10563
+      "stars": 15894,
+      "forks": 1215,
+      "stars_period": 10809
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 95786,
-      "forks": 16315,
-      "stars_period": 41588
+      "stars": 96540,
+      "forks": 16428,
+      "stars_period": 41066
     }
   ]
 }
