@@ -1,0 +1,118 @@
+{
+  "period": "weekly",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T18:04:29+09:00",
+  "source": "https://github.com/trending?since=weekly",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+      "language": "Rust",
+      "stars": 17845,
+      "forks": 1536,
+      "stars_period": 7587
+    },
+    {
+      "rank": 2,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+      "language": "C++",
+      "stars": 6230,
+      "forks": 1139,
+      "stars_period": 3232
+    },
+    {
+      "rank": 3,
+      "full_name": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "description_ko": "생성형 UI를 위한 개방형 표준",
+      "language": "TypeScript",
+      "stars": 22894,
+      "forks": 1772,
+      "stars_period": 5928
+    },
+    {
+      "rank": 4,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_ko": "모든 소비자용 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac용 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+      "language": "C++",
+      "stars": 60968,
+      "forks": 7038,
+      "stars_period": 9831
+    },
+    {
+      "rank": 5,
+      "full_name": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "description_ko": "",
+      "language": "Python",
+      "stars": 23250,
+      "forks": 3442,
+      "stars_period": 2919
+    },
+    {
+      "rank": 6,
+      "full_name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description_ko": "인기 있는 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+      "language": null,
+      "stars": 139351,
+      "forks": 15175,
+      "stars_period": 6685
+    },
+    {
+      "rank": 7,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
+      "language": "Python",
+      "stars": 11121,
+      "forks": 2033,
+      "stars_period": 3748
+    },
+    {
+      "rank": 8,
+      "full_name": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description_ko": "Apple Silicon용 지속적 배치 및 SSD 캐싱을 갖춘 LLM 추론 서버 — macOS 메뉴 표시줄에서 관리",
+      "language": "Python",
+      "stars": 25527,
+      "forks": 2643,
+      "stars_period": 1236
+    },
+    {
+      "rank": 9,
+      "full_name": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description_ko": "Infisical은 비밀, 인증서, 액세스 및 AI 에이전트를 보호하기 위한 오픈 소스 플랫폼입니다.",
+      "language": "TypeScript",
+      "stars": 33807,
+      "forks": 2941,
+      "stars_period": 2684
+    },
+    {
+      "rank": 10,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식베이스 구성, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix용 봇(예: ChatGPT(GPT)와 통합), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes 에이전트, Multica",
+      "language": "Python",
+      "stars": 23393,
+      "forks": 2264,
+      "stars_period": 3346
+    }
+  ]
+}

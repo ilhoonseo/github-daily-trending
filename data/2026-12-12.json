@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T18:04:29+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "도구 출력을 코딩 에이전트의 컨텍스트 창에서 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 텔레메트리 없음.",
+      "language": "JavaScript",
+      "stars": 37193,
+      "forks": 2507,
+      "stars_period": 468,
+      "stars_today": 468
+    },
+    {
+      "rank": 2,
+      "full_name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "description_ko": "여러 단계로 진행하는 보안 감사용 코딩 에이전트 스킬. 독립적으로 검증되고 기계가 읽을 수 있는 결과를 낸다.",
+      "language": "JavaScript",
+      "stars": 85657,
+      "forks": 5929,
+      "stars_period": 462,
+      "stars_today": 462
+    },
+    {
+      "rank": 3,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식베이스 구성, 플러그인 시스템 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix용 봇(예: ChatGPT(GPT)와 통합), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes 에이전트, Multica",
+      "language": "Python",
+      "stars": 23393,
+      "forks": 2264,
+      "stars_period": 1556,
+      "stars_today": 1556
+    },
+    {
+      "rank": 4,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "description_ko": "오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해상 운송 병목 지점, 시장 및 국가 위험.",
+      "language": "TypeScript",
+      "stars": 93146,
+      "forks": 14632,
+      "stars_period": 675,
+      "stars_today": 675
+    },
+    {
+      "rank": 5,
+      "full_name": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "description_ko": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex 및 40개 이상의 에이전트",
+      "language": "Python",
+      "stars": 23602,
+      "forks": 2507,
+      "stars_period": 178,
+      "stars_today": 178
+    },
+    {
+      "rank": 6,
+      "full_name": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "description_ko": "Hindsight: 학습하는 상담원 메모리",
+      "language": "Python",
+      "stars": 71086,
+      "forks": 8787,
+      "stars_period": 1279,
+      "stars_today": 1279
+    },
+    {
+      "rank": 7,
+      "full_name": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "description_ko": "애플리케이션을 구축하기 위한 Salesforce의 엄선된 에이전트 스킬 모음. Agentforce Vibes에 최적화되었으며 모든 AI 도구와 호환됩니다.",
+      "language": "Python",
+      "stars": 1563,
+      "forks": 583,
+      "stars_period": 213,
+      "stars_today": 213
+    },
+    {
+      "rank": 8,
+      "full_name": "MiniMax-AI/minimax-code",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "description_ko": "MiniMax 코드: 비용 및 주의력 제약 하에서 지능 제공",
+      "language": "TypeScript",
+      "stars": 3427,
+      "forks": 527,
+      "stars_period": 413,
+      "stars_today": 413
+    },
+    {
+      "rank": 9,
+      "full_name": "MervinPraison/PraisonAI",
+      "url": "https://github.com/MervinPraison/PraisonAI",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "description_ko": "엄격한 규제를 받는 팀과 AI를 자신의 컴퓨터에서 사용하고자 하는 모든 사람을 위한 비공개 AI 에이전트입니다. 완전히 오프라인으로 실행되는 오픈 소스 Python 에이전트 프레임워크.",
+      "language": "Python",
+      "stars": 10110,
+      "forks": 1777,
+      "stars_period": 24,
+      "stars_today": 24
+    },
+    {
+      "rank": 10,
+      "full_name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "description_ko": "AI 에이전트가 방에서 가장 게으른 수석 개발자처럼 생각하도록 만듭니다. 최고의 코드는 작성하지 않은 코드입니다.",
+      "language": "JavaScript",
+      "stars": 209742,
+      "forks": 12266,
+      "stars_period": 643,
+      "stars_today": 643
+    }
+  ]
+}
