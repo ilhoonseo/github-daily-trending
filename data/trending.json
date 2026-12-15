@@ -1,7 +1,7 @@
 {
   "period": "daily",
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T21:00:10+09:00",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T18:57:56+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,70 +11,70 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "description_ko": "HTML을 쓰고 영상을 렌더링한다. 에이전트를 위해 만들었다.",
       "language": "TypeScript",
-      "stars": 102625,
-      "forks": 9738,
-      "stars_period": 2731,
-      "stars_today": 2731
+      "stars": 105514,
+      "forks": 10008,
+      "stars_period": 1514,
+      "stars_today": 1514
     },
     {
       "rank": 2,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "description_ko": "도구 출력을 코딩 에이전트의 컨텍스트 창에서 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 텔레메트리 없음.",
+      "description_ko": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 텔레메트리 없음.",
       "language": "JavaScript",
-      "stars": 39862,
-      "forks": 2825,
-      "stars_period": 1524,
-      "stars_today": 1524
+      "stars": 40736,
+      "forks": 2694,
+      "stars_period": 1527,
+      "stars_today": 1527
     },
     {
       "rank": 3,
       "full_name": "abhinavxd/libredesk",
       "url": "https://github.com/abhinavxd/libredesk",
       "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "description_ko": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "description_ko": "단일 바이너리로 제공되는 오픈 소스, 자체 호스팅 고객 지원 데스크. Intercom, Zendesk, Chatwoot의 가벼운 대안.",
       "language": "Go",
-      "stars": 4600,
-      "forks": 611,
-      "stars_period": 773,
-      "stars_today": 773
+      "stars": 5234,
+      "forks": 711,
+      "stars_period": 768,
+      "stars_today": 768
     },
     {
       "rank": 4,
       "full_name": "horizon-rust/horizon",
       "url": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
-      "description_ko": "Minecraft 26.3 rewritten in Rust.",
+      "description_ko": "Rust로 다시 작성된 Minecraft 26.3.",
       "language": "Rust",
-      "stars": 12271,
-      "forks": 2422,
-      "stars_period": 87,
-      "stars_today": 87
+      "stars": 13376,
+      "forks": 2528,
+      "stars_period": 85,
+      "stars_today": 85
     },
     {
       "rank": 5,
       "full_name": "openai/skills",
       "url": "https://github.com/openai/skills",
       "description": "Skills Catalog for Codex",
-      "description_ko": "Skills Catalog for Codex",
+      "description_ko": "Codex용 스킬 카탈로그",
       "language": "Python",
-      "stars": 29634,
-      "forks": 2140,
-      "stars_period": 99,
-      "stars_today": 99
+      "stars": 30094,
+      "forks": 2242,
+      "stars_period": 95,
+      "stars_today": 95
     },
     {
       "rank": 6,
       "full_name": "Alishahryar1/free-claude-code",
       "url": "https://github.com/Alishahryar1/free-claude-code",
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "description_ko": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "description_ko": "터미널, 앱, IDE 또는 휴대폰에서, 그리고 이제는 OpenClaw(음성 지원 + ToS 친화적)와 같은 네이티브 브라우저 세션(멀티 하네스 + 멀티 모델)을 통해 브라우저에서도 Claude Code, Codex, Antigravity, VSCode, Pi 및 OpenCode(및 기타 6개의 하네스)를 무료로(13억 개 이상의 무료 토큰) 사용할 수 있습니다.",
       "language": "Python",
-      "stars": 79614,
-      "forks": 12363,
-      "stars_period": 500,
-      "stars_today": 500
+      "stars": 80296,
+      "forks": 12463,
+      "stars_period": 496,
+      "stars_today": 496
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 제공",
       "language": "TypeScript",
-      "stars": 13963,
-      "forks": 1810,
-      "stars_period": 3388,
-      "stars_today": 3388
+      "stars": 16294,
+      "forks": 1905,
+      "stars_period": 3377,
+      "stars_today": 3377
     },
     {
       "rank": 8,
@@ -95,10 +95,10 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "description_ko": "수백 개의 모델 및 제공업체. 하나의 명령어로 하드웨어에서 실행되는 항목을 찾을 수 있습니다.",
       "language": "Rust",
-      "stars": 40533,
-      "forks": 2843,
-      "stars_period": 553,
-      "stars_today": 553
+      "stars": 40982,
+      "forks": 2948,
+      "stars_period": 547,
+      "stars_today": 547
     },
     {
       "rank": 9,
@@ -107,10 +107,10 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "description_ko": "Shannon은 웹 애플리케이션 및 API를 위한 AI 펜테스터입니다. Shannon은 소스 코드를 분석하고, 공격 벡터를 식별하며, 실제 취약점 공격을 실행하여 취약점이 프로덕션 환경에 도달하기 전에 이를 입증합니다.",
       "language": "TypeScript",
-      "stars": 53771,
-      "forks": 6539,
-      "stars_period": 672,
-      "stars_today": 672
+      "stars": 54332,
+      "forks": 6650,
+      "stars_period": 673,
+      "stars_today": 673
     },
     {
       "rank": 10,
@@ -119,10 +119,10 @@
       "description": "The agent that grows with you",
       "description_ko": "귀사와 함께 성장하는 에이전트",
       "language": "Python",
-      "stars": 271995,
-      "forks": 62532,
-      "stars_period": 676,
-      "stars_today": 676
+      "stars": 272529,
+      "forks": 62485,
+      "stars_period": 671,
+      "stars_today": 671
     }
   ]
 }

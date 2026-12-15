@@ -1,0 +1,118 @@
+{
+  "period": "weekly",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T18:57:56+09:00",
+  "source": "https://github.com/trending?since=weekly",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM 및 SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
+      "language": "Rust",
+      "stars": 20018,
+      "forks": 1653,
+      "stars_period": 8440
+    },
+    {
+      "rank": 2,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 텔레메트리 없음.",
+      "language": "JavaScript",
+      "stars": 40737,
+      "forks": 2694,
+      "stars_period": 4998
+    },
+    {
+      "rank": 3,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
+      "language": "Python",
+      "stars": 24917,
+      "forks": 2339,
+      "stars_period": 5089
+    },
+    {
+      "rank": 4,
+      "full_name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "description_ko": "에이전트 스킬: 모든 프로세스, 아이디어 또는 문제를 ICM 작업 공간(에이전트 아키텍처로서의 폴더 구조)으로 설계하거나 기존 폴더를 ICM 작업 공간으로 재구성합니다.",
+      "language": "Python",
+      "stars": 12543,
+      "forks": 1057,
+      "stars_period": 4326
+    },
+    {
+      "rank": 5,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
+      "language": "Python",
+      "stars": 14459,
+      "forks": 2622,
+      "stars_period": 4770
+    },
+    {
+      "rank": 6,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+      "language": "C++",
+      "stars": 7229,
+      "forks": 1194,
+      "stars_period": 3262
+    },
+    {
+      "rank": 7,
+      "full_name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "description_ko": "오픈 소스 실시간 글로벌 인텔리전스 대시보드, REST API 및 MCP 서버 — 실시간 지정학, 분쟁, 해상 운송 병목 지점, 시장 및 국가 위험.",
+      "language": "TypeScript",
+      "stars": 94874,
+      "forks": 14759,
+      "stars_period": 3140
+    },
+    {
+      "rank": 8,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 봇 플릿을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+      "language": "TypeScript",
+      "stars": 184516,
+      "forks": 11868,
+      "stars_period": 20076
+    },
+    {
+      "rank": 9,
+      "full_name": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_ko": "모든 소비자 하드웨어에서 실행되는 대규모 AI 모델: Windows/Linux/Mac에서 원클릭 설치. Strata 추론 엔진은 모든 Intel, AMD, Nvidia 및 Apple 하드웨어를 지원합니다.",
+      "language": "C++",
+      "stars": 63852,
+      "forks": 7141,
+      "stars_period": 7858
+    },
+    {
+      "rank": 10,
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "description_ko": "데스크톱용 올인원 로컬 AI 스튜디오: 채팅, 이미지 및 동영상 생성, 코딩 에이전트를 하나의 무료 오픈 소스 앱에서 이용할 수 있습니다. Windows 및 Linux. Docker, 터미널, 클라우드가 필요하지 않습니다.",
+      "language": "TypeScript",
+      "stars": 9164,
+      "forks": 1187,
+      "stars_period": 3737
+    }
+  ]
+}
