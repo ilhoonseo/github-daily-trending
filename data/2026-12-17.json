@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-17",
-  "fetched_at": "2026-12-17T01:37:22+09:00",
+  "fetched_at": "2026-12-17T08:43:40+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 9743,
-      "forks": 1242,
+      "stars": 10062,
+      "forks": 1249,
       "stars_period": 621,
       "stars_today": 621
     },
@@ -23,8 +23,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "description_ko": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars": 2412,
-      "forks": 277,
+      "stars": 2593,
+      "forks": 282,
       "stars_period": 830,
       "stars_today": 830
     },
@@ -35,8 +35,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "description_ko": "HTML을 쓰고 영상을 렌더링한다. 에이전트를 위해 만들었다.",
       "language": "TypeScript",
-      "stars": 108146,
-      "forks": 10186,
+      "stars": 108513,
+      "forks": 10139,
       "stars_period": 2126,
       "stars_today": 2126
     },
@@ -47,8 +47,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_ko": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 70931,
-      "forks": 7006,
+      "stars": 71243,
+      "forks": 7020,
       "stars_period": 899,
       "stars_today": 899
     },
@@ -59,8 +59,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 349285,
-      "forks": 29670,
+      "stars": 349547,
+      "forks": 29671,
       "stars_period": 1313,
       "stars_today": 1313
     },
@@ -71,8 +71,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17458,
-      "forks": 3088,
+      "stars": 17880,
+      "forks": 3123,
       "stars_period": 2615,
       "stars_today": 2615
     },
@@ -83,8 +83,8 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "description_ko": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
-      "stars": 1772,
-      "forks": 130,
+      "stars": 1880,
+      "forks": 136,
       "stars_period": 521,
       "stars_today": 521
     },
@@ -95,8 +95,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "description_ko": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars": 14630,
-      "forks": 2593,
+      "stars": 14799,
+      "forks": 2602,
       "stars_period": 1040,
       "stars_today": 1040
     },
@@ -107,8 +107,8 @@
       "description": "",
       "description_ko": "",
       "language": "Python",
-      "stars": 10778,
-      "forks": 2342,
+      "stars": 10880,
+      "forks": 2352,
       "stars_period": 170,
       "stars_today": 170
     },
@@ -119,8 +119,8 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "description_ko": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 3324,
-      "forks": 3053,
+      "stars": 3356,
+      "forks": 3055,
       "stars_period": 6,
       "stars_today": 6
     }
