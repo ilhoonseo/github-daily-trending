@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2026-12-16",
+  "fetched_at": "2026-12-16T14:29:49+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
+      "language": "Python",
+      "stars": 16536,
+      "forks": 2928,
+      "stars_period": 1685,
+      "stars_today": 1685
+    },
+    {
+      "rank": 2,
+      "full_name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description_ko": "HTML을 쓰고 영상을 렌더링한다. 에이전트를 위해 만들었다.",
+      "language": "TypeScript",
+      "stars": 107160,
+      "forks": 10109,
+      "stars_period": 3193,
+      "stars_today": 3193
+    },
+    {
+      "rank": 3,
+      "full_name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "description_ko": "귀사와 함께 성장하는 에이전트",
+      "language": "Python",
+      "stars": 273147,
+      "forks": 62589,
+      "stars_period": 672,
+      "stars_today": 672
+    },
+    {
+      "rank": 4,
+      "full_name": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "description_ko": "Rust로 다시 작성된 Minecraft 26.3.",
+      "language": "Rust",
+      "stars": 14171,
+      "forks": 2565,
+      "stars_period": 1216,
+      "stars_today": 1216
+    },
+    {
+      "rank": 5,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 제공",
+      "language": "TypeScript",
+      "stars": 17693,
+      "forks": 2062,
+      "stars_period": 2654,
+      "stars_today": 2654
+    },
+    {
+      "rank": 6,
+      "full_name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "description_ko": "실제로 동작하는 에이전트 스킬 프레임워크이자 소프트웨어 개발 방법론.",
+      "language": "Shell",
+      "stars": 338678,
+      "forks": 30210,
+      "stars_period": 588,
+      "stars_today": 588
+    },
+    {
+      "rank": 7,
+      "full_name": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 원격 측정 없음.",
+      "language": "JavaScript",
+      "stars": 41345,
+      "forks": 2731,
+      "stars_period": 968,
+      "stars_today": 968
+    },
+    {
+      "rank": 8,
+      "full_name": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "description_ko": "Kronos: 금융 시장 언어를 위한 파운데이션 모델",
+      "language": "Python",
+      "stars": 49528,
+      "forks": 8285,
+      "stars_period": 76,
+      "stars_today": 76
+    },
+    {
+      "rank": 9,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
+      "language": "Shell",
+      "stars": 348555,
+      "forks": 29606,
+      "stars_period": 953,
+      "stars_today": 953
+    },
+    {
+      "rank": 10,
+      "full_name": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "description_ko": "빠른 네이티브 Microsoft Teams 채팅 클라이언트.",
+      "language": "Rust",
+      "stars": 2005,
+      "forks": 223,
+      "stars_period": 621,
+      "stars_today": 621
+    }
+  ]
+}
