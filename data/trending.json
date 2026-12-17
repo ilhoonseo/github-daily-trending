@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-17",
-  "fetched_at": "2026-12-17T08:43:40+09:00",
+  "fetched_at": "2026-12-17T13:20:01+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 10062,
-      "forks": 1249,
-      "stars_period": 621,
-      "stars_today": 621
+      "stars": 10309,
+      "forks": 1264,
+      "stars_period": 620,
+      "stars_today": 620
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "description_ko": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars": 2593,
-      "forks": 282,
-      "stars_period": 830,
-      "stars_today": 830
+      "stars": 2685,
+      "forks": 291,
+      "stars_period": 825,
+      "stars_today": 825
     },
     {
       "rank": 3,
@@ -35,10 +35,10 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "description_ko": "HTML을 쓰고 영상을 렌더링한다. 에이전트를 위해 만들었다.",
       "language": "TypeScript",
-      "stars": 108513,
-      "forks": 10139,
-      "stars_period": 2126,
-      "stars_today": 2126
+      "stars": 108834,
+      "forks": 10147,
+      "stars_period": 2118,
+      "stars_today": 2118
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_ko": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 71243,
-      "forks": 7020,
-      "stars_period": 899,
-      "stars_today": 899
+      "stars": 71524,
+      "forks": 7037,
+      "stars_period": 753,
+      "stars_today": 753
     },
     {
       "rank": 5,
@@ -59,8 +59,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 349547,
-      "forks": 29671,
+      "stars": 349834,
+      "forks": 29670,
       "stars_period": 1313,
       "stars_today": 1313
     },
@@ -71,10 +71,10 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17880,
-      "forks": 3123,
-      "stars_period": 2615,
-      "stars_today": 2615
+      "stars": 18159,
+      "forks": 3115,
+      "stars_period": 2614,
+      "stars_today": 2614
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "description_ko": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "language": "C#",
-      "stars": 1880,
-      "forks": 136,
-      "stars_period": 521,
-      "stars_today": 521
+      "stars": 1940,
+      "forks": 141,
+      "stars_period": 523,
+      "stars_today": 523
     },
     {
       "rank": 8,
@@ -95,8 +95,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "description_ko": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "stars": 14799,
-      "forks": 2602,
+      "stars": 14912,
+      "forks": 2516,
       "stars_period": 1040,
       "stars_today": 1040
     },
@@ -107,10 +107,10 @@
       "description": "",
       "description_ko": "",
       "language": "Python",
-      "stars": 10880,
-      "forks": 2352,
-      "stars_period": 170,
-      "stars_today": 170
+      "stars": 10986,
+      "forks": 2360,
+      "stars_period": 173,
+      "stars_today": 173
     },
     {
       "rank": 10,
@@ -119,8 +119,8 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "description_ko": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
-      "stars": 3356,
-      "forks": 3055,
+      "stars": 3395,
+      "forks": 3053,
       "stars_period": 6,
       "stars_today": 6
     }

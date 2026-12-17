@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-12-17",
-  "fetched_at": "2026-12-17T08:43:40+09:00",
+  "fetched_at": "2026-12-17T13:20:01+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_ko": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 41755,
-      "forks": 2772,
-      "stars_period": 5826
+      "stars": 41834,
+      "forks": 2758,
+      "stars_period": 6499
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 17881,
-      "forks": 3123,
-      "stars_period": 5745
+      "stars": 18161,
+      "forks": 3115,
+      "stars_period": 7756
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 18560,
-      "forks": 2165,
-      "stars_period": 11968
+      "stars": 18722,
+      "forks": 1905,
+      "stars_period": 12710
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25295,
-      "forks": 2378,
-      "stars_period": 5036
+      "stars": 25361,
+      "forks": 2350,
+      "stars_period": 5035
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "description_ko": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "stars": 3683,
-      "forks": 443,
-      "stars_period": 1218
+      "stars": 3701,
+      "forks": 439,
+      "stars_period": 1071
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_ko": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 21188,
-      "forks": 1756,
-      "stars_period": 7804
+      "stars": 21312,
+      "forks": 1745,
+      "stars_period": 6972
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "description_ko": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 95218,
-      "forks": 14638,
-      "stars_period": 3337
+      "stars": 95256,
+      "forks": 14602,
+      "stars_period": 3507
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "description_ko": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 9622,
-      "forks": 1232,
-      "stars_period": 3996
+      "stars": 9661,
+      "forks": 1238,
+      "stars_period": 3813
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
-      "stars": 7709,
-      "forks": 1270,
-      "stars_period": 2937
+      "stars": 7763,
+      "forks": 1244,
+      "stars_period": 2714
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "description_ko": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 23962,
-      "forks": 2494,
-      "stars_period": 1038
+      "stars": 24005,
+      "forks": 2493,
+      "stars_period": 1082
     }
   ]
 }
