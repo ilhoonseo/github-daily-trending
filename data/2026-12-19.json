@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-19",
-  "fetched_at": "2026-12-19T02:16:03+09:00",
+  "fetched_at": "2026-12-19T06:30:11+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
       "language": "Shell",
-      "stars": 351796,
-      "forks": 29827,
+      "stars": 351950,
+      "forks": 29845,
       "stars_period": 1242,
       "stars_today": 1242
     },
@@ -23,8 +23,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 론칭 영상 및 모션 디자인.",
       "language": "TypeScript",
-      "stars": 3656,
-      "forks": 257,
+      "stars": 3883,
+      "forks": 265,
       "stars_period": 768,
       "stars_today": 768
     },
@@ -35,8 +35,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 11883,
-      "forks": 1397,
+      "stars": 11956,
+      "forks": 1400,
       "stars_period": 1117,
       "stars_today": 1117
     },
@@ -47,8 +47,8 @@
       "description": "The PHP Interpreter",
       "description_ko": "PHP 인터프리터",
       "language": "C",
-      "stars": 41958,
-      "forks": 8562,
+      "stars": 41974,
+      "forks": 8563,
       "stars_period": 41,
       "stars_today": 41
     },
@@ -59,8 +59,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
       "language": "Python",
-      "stars": 6462,
-      "forks": 670,
+      "stars": 6534,
+      "forks": 675,
       "stars_period": 711,
       "stars_today": 711
     },
@@ -71,8 +71,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "description_ko": "openpilot은 로봇 공학용 운영 체제입니다. 현재 300대 이상의 지원 차량에서 운전자 보조 시스템을 업그레이드합니다.",
       "language": "Python",
-      "stars": 65724,
-      "forks": 11607,
+      "stars": 65796,
+      "forks": 11611,
       "stars_period": 715,
       "stars_today": 715
     },
@@ -83,8 +83,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 Claude는 완벽해집니다",
       "language": "HTML",
-      "stars": 73271,
-      "forks": 7133,
+      "stars": 73439,
+      "forks": 7137,
       "stars_period": 1179,
       "stars_today": 1179
     },
@@ -95,8 +95,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "description_ko": "실제로 동작하는 에이전트 스킬 프레임워크이자 소프트웨어 개발 방법론.",
       "language": "Shell",
-      "stars": 340274,
-      "forks": 30292,
+      "stars": 340391,
+      "forks": 30299,
       "stars_period": 715,
       "stars_today": 715
     },
@@ -107,8 +107,8 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "description_ko": "데이터 및 AI를 위한 개방형 멀티모달 카탈로그",
       "language": "Java",
-      "stars": 3861,
-      "forks": 748,
+      "stars": 3952,
+      "forks": 752,
       "stars_period": 112,
       "stars_today": 112
     },
@@ -119,8 +119,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_ko": "비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장. 봇이 없는 로컬 SQLite, BYOK 및 Granola에 대한 네이티브 Rust/GPUI 대안.",
       "language": "Rust",
-      "stars": 10390,
-      "forks": 879,
+      "stars": 10499,
+      "forks": 882,
       "stars_period": 16,
       "stars_today": 16
     }
