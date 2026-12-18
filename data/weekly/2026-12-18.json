@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T06:43:20+09:00",
+  "fetched_at": "2026-12-18T12:39:44+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 19059,
-      "forks": 3238,
-      "stars_period": 7756
+      "stars": 19316,
+      "forks": 3260,
+      "stars_period": 8324
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 19217,
-      "forks": 1968,
-      "stars_period": 12710
+      "stars": 19377,
+      "forks": 1981,
+      "stars_period": 13305
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_ko": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42106,
-      "forks": 2775,
-      "stars_period": 6499
+      "stars": 42182,
+      "forks": 2782,
+      "stars_period": 6461
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 25569,
-      "forks": 2367,
-      "stars_period": 5035
+      "stars": 25624,
+      "forks": 2379,
+      "stars_period": 4378
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_ko": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 21716,
-      "forks": 1784,
-      "stars_period": 6972
+      "stars": 21829,
+      "forks": 1798,
+      "stars_period": 5835
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "description_ko": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
-      "stars": 95393,
-      "forks": 14615,
-      "stars_period": 3507
+      "stars": 95449,
+      "forks": 14620,
+      "stars_period": 3418
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11139,
-      "forks": 1332,
-      "stars_period": 907
+      "stars": 11398,
+      "forks": 1347,
+      "stars_period": 2209
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "description_ko": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
       "language": "TypeScript",
-      "stars": 3757,
-      "forks": 440,
-      "stars_period": 1071
+      "stars": 3778,
+      "forks": 442,
+      "stars_period": 940
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "description_ko": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 24096,
-      "forks": 2503,
-      "stars_period": 1082
+      "stars": 24141,
+      "forks": 2505,
+      "stars_period": 952
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_ko": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 72401,
-      "forks": 7094,
-      "stars_period": 1319
+      "stars": 72675,
+      "forks": 7106,
+      "stars_period": 2256
     }
   ]
 }

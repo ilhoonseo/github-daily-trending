@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T06:43:20+09:00",
+  "fetched_at": "2026-12-18T12:39:44+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 11139,
-      "forks": 1332,
-      "stars_period": 1238,
-      "stars_today": 1238
+      "stars": 11398,
+      "forks": 1347,
+      "stars_period": 1248,
+      "stars_today": 1248
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 350747,
-      "forks": 29737,
-      "stars_period": 1341,
-      "stars_today": 1341
+      "stars": 351030,
+      "forks": 29761,
+      "stars_period": 1347,
+      "stars_today": 1347
     },
     {
       "rank": 3,
@@ -35,10 +35,10 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_ko": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 72401,
-      "forks": 7094,
-      "stars_period": 1270,
-      "stars_today": 1270
+      "stars": 72675,
+      "forks": 7106,
+      "stars_period": 1265,
+      "stars_today": 1265
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_ko": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars": 5899,
-      "forks": 639,
-      "stars_period": 242,
-      "stars_today": 242
+      "stars": 6082,
+      "forks": 648,
+      "stars_period": 265,
+      "stars_today": 265
     },
     {
       "rank": 5,
@@ -59,10 +59,10 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "description_ko": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars": 3028,
-      "forks": 323,
-      "stars_period": 669,
-      "stars_today": 669
+      "stars": 3096,
+      "forks": 330,
+      "stars_period": 670,
+      "stars_today": 670
     },
     {
       "rank": 6,
@@ -71,10 +71,10 @@
       "description": "⚡️ Express inspired web framework written in Go",
       "description_ko": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "stars": 40938,
-      "forks": 2249,
-      "stars_period": 388,
-      "stars_today": 388
+      "stars": 41008,
+      "forks": 2251,
+      "stars_period": 385,
+      "stars_today": 385
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "description_ko": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 65244,
-      "forks": 11572,
-      "stars_period": 264,
-      "stars_today": 264
+      "stars": 65426,
+      "forks": 11585,
+      "stars_period": 218,
+      "stars_today": 218
     },
     {
       "rank": 8,
@@ -95,10 +95,10 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "description_ko": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars": 40783,
-      "forks": 1079,
-      "stars_period": 366,
-      "stars_today": 366
+      "stars": 40859,
+      "forks": 1082,
+      "stars_period": 369,
+      "stars_today": 369
     },
     {
       "rank": 9,
@@ -107,10 +107,10 @@
       "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "description_ko": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
       "language": "C#",
-      "stars": 2143,
-      "forks": 151,
-      "stars_period": 388,
-      "stars_today": 388
+      "stars": 2187,
+      "forks": 154,
+      "stars_period": 386,
+      "stars_today": 386
     },
     {
       "rank": 10,
@@ -119,10 +119,10 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 19059,
-      "forks": 3238,
-      "stars_period": 1432,
-      "stars_today": 1432
+      "stars": 19316,
+      "forks": 3260,
+      "stars_period": 1419,
+      "stars_today": 1419
     }
   ]
 }
