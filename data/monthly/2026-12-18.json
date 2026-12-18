@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T12:39:44+09:00",
+  "fetched_at": "2026-12-18T20:53:13+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_ko": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 45253,
-      "forks": 16271,
+      "stars": 45647,
+      "forks": 16430,
       "stars_period": 39703
     },
     {
@@ -22,64 +22,64 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39255,
-      "forks": 3628,
+      "stars": 39346,
+      "forks": 3637,
       "stars_period": 31430
     },
     {
       "rank": 3,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_ko": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 11786,
+      "forks": 1389,
+      "stars_period": 2840
+    },
+    {
+      "rank": 4,
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85419,
-      "forks": 7728,
+      "stars": 85529,
+      "forks": 7742,
       "stars_period": 17109
     },
     {
-      "rank": 4,
+      "rank": 5,
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74443,
-      "forks": 6830,
+      "stars": 74524,
+      "forks": 6840,
       "stars_period": 15649
     },
     {
-      "rank": 5,
+      "rank": 6,
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18358,
-      "forks": 1804,
+      "stars": 18399,
+      "forks": 1805,
       "stars_period": 8556
     },
     {
-      "rank": 6,
+      "rank": 7,
       "full_name": "pingdotgg/t3code",
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 104119,
-      "forks": 17455,
+      "stars": 104430,
+      "forks": 17508,
       "stars_period": 40810
-    },
-    {
-      "rank": 7,
-      "full_name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "description_ko": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars": 26002,
-      "forks": 2959,
-      "stars_period": 9261
     },
     {
       "rank": 8,
@@ -88,31 +88,31 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47609,
-      "forks": 10104,
+      "stars": 47697,
+      "forks": 10161,
       "stars_period": 6440
     },
     {
       "rank": 9,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "description_ko": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars": 26109,
+      "forks": 2974,
+      "stars_period": 9261
+    },
+    {
+      "rank": 10,
       "full_name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 192366,
-      "forks": 12428,
+      "stars": 193549,
+      "forks": 12507,
       "stars_period": 64558
-    },
-    {
-      "rank": 10,
-      "full_name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "description_ko": "OpenAI Plugins",
-      "language": "JavaScript",
-      "stars": 11398,
-      "forks": 1347,
-      "stars_period": 2840
     }
   ]
 }
