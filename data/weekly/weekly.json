@@ -1,7 +1,7 @@
 {
   "period": "weekly",
-  "date": "2026-12-18",
-  "fetched_at": "2026-12-18T20:53:13+09:00",
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T02:16:03+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -9,10 +9,10 @@
       "full_name": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
-      "description_ko": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 19642,
-      "forks": 3303,
+      "stars": 19810,
+      "forks": 3327,
       "stars_period": 8324
     },
     {
@@ -20,10 +20,10 @@
       "full_name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 제공",
       "language": "TypeScript",
-      "stars": 19699,
-      "forks": 2006,
+      "stars": 19819,
+      "forks": 2015,
       "stars_period": 13305
     },
     {
@@ -31,10 +31,10 @@
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "description_ko": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "도구 출력을 코딩 에이전트의 컨텍스트 창에서 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 텔레메트리 없음.",
       "language": "JavaScript",
-      "stars": 42351,
-      "forks": 2792,
+      "stars": 42428,
+      "forks": 2793,
       "stars_period": 6461
     },
     {
@@ -42,10 +42,10 @@
       "full_name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
-      "description_ko": "OpenAI Plugins",
+      "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 11786,
-      "forks": 1389,
+      "stars": 11885,
+      "forks": 1397,
       "stars_period": 2209
     },
     {
@@ -53,10 +53,10 @@
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "description_ko": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
       "language": "Python",
-      "stars": 25737,
-      "forks": 2391,
+      "stars": 25789,
+      "forks": 2393,
       "stars_period": 4378
     },
     {
@@ -66,8 +66,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 구축된 최신 Windows 작업 관리자.",
       "language": "Rust",
-      "stars": 25386,
-      "forks": 860,
+      "stars": 25848,
+      "forks": 877,
       "stars_period": 11560
     },
     {
@@ -77,8 +77,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "description_ko": "즉시 모드와 유지 모드를 결합한 Rust용 GPU 가속 오픈 소스 UI 프레임워크입니다. 🚀",
       "language": "Rust",
-      "stars": 7656,
-      "forks": 336,
+      "stars": 7718,
+      "forks": 344,
       "stars_period": 3244
     },
     {
@@ -86,10 +86,10 @@
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "description_ko": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 Claude는 완벽해집니다",
       "language": "HTML",
-      "stars": 73065,
-      "forks": 7121,
+      "stars": 73273,
+      "forks": 7133,
       "stars_period": 2256
     },
     {
@@ -99,8 +99,8 @@
       "description": "",
       "description_ko": "",
       "language": "Lua",
-      "stars": 2324,
-      "forks": 645,
+      "stars": 2330,
+      "forks": 647,
       "stars_period": 307
     },
     {
@@ -108,10 +108,10 @@
       "full_name": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "description_ko": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
       "language": "Rust",
-      "stars": 22050,
-      "forks": 1821,
+      "stars": 22171,
+      "forks": 1836,
       "stars_period": 5835
     }
   ]
