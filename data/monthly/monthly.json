@@ -1,7 +1,7 @@
 {
   "period": "monthly",
-  "date": "2026-12-19",
-  "fetched_at": "2026-12-19T20:23:04+09:00",
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T01:25:36+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -9,10 +9,10 @@
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 증거 기반 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속성.",
+      "description_ko": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 46457,
-      "forks": 16723,
+      "stars": 46614,
+      "forks": 16796,
       "stars_period": 38149
     },
     {
@@ -20,10 +20,10 @@
       "full_name": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 87개의 스킬, 17개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
+      "description_ko": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39574,
-      "forks": 3648,
+      "stars": 39632,
+      "forks": 3655,
       "stars_period": 29282
     },
     {
@@ -31,10 +31,10 @@
       "full_name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
-      "description_ko": "OpenAI 플러그인",
+      "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12192,
-      "forks": 1437,
+      "stars": 12228,
+      "forks": 1440,
       "stars_period": 3939
     },
     {
@@ -42,10 +42,10 @@
       "full_name": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
+      "description_ko": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85775,
-      "forks": 7767,
+      "stars": 85829,
+      "forks": 7774,
       "stars_period": 16343
     },
     {
@@ -53,10 +53,10 @@
       "full_name": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "description_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/",
+      "description_ko": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74698,
-      "forks": 6858,
+      "stars": 74725,
+      "forks": 6863,
       "stars_period": 15466
     },
     {
@@ -64,10 +64,10 @@
       "full_name": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+      "description_ko": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 195536,
-      "forks": 12658,
+      "stars": 196168,
+      "forks": 12704,
       "stars_period": 66334
     },
     {
@@ -77,8 +77,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 105284,
-      "forks": 17631,
+      "stars": 105504,
+      "forks": 17660,
       "stars_period": 40618
     },
     {
@@ -86,10 +86,10 @@
       "full_name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
+      "description_ko": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47901,
-      "forks": 10330,
+      "stars": 47932,
+      "forks": 10366,
       "stars_period": 6113
     },
     {
@@ -97,10 +97,10 @@
       "full_name": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "description_ko": "Stitch MCP 서버와 함께 작동하도록 설계된 에이전트 스킬 라이브러리입니다. 각 스킬은 Antigravity, Gemini CLI, Claude Code, Cursor와 같은 코딩 에이전트와의 호환성을 위해 Agent Skills 개방형 표준을 따릅니다.",
+      "description_ko": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18460,
-      "forks": 1809,
+      "stars": 18477,
+      "forks": 1810,
       "stars_period": 8274
     },
     {
@@ -108,10 +108,10 @@
       "full_name": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
-      "description_ko": "Cursor 플러그인 사양 및 공식 플러그인",
+      "description_ko": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 26314,
-      "forks": 3004,
+      "stars": 26378,
+      "forks": 3013,
       "stars_period": 9226
     }
   ]
