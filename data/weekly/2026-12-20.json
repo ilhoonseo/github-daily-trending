@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-12-20",
-  "fetched_at": "2026-12-20T05:48:26+09:00",
+  "fetched_at": "2026-12-20T12:17:55+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "stars": 20497,
-      "forks": 3437,
-      "stars_period": 8898
+      "stars": 20619,
+      "forks": 3453,
+      "stars_period": 9188
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars": 20410,
-      "forks": 2067,
-      "stars_period": 12361
+      "stars": 20471,
+      "forks": 2072,
+      "stars_period": 11441
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12256,
-      "forks": 1440,
-      "stars_period": 3250
+      "stars": 12293,
+      "forks": 1443,
+      "stars_period": 3634
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_ko": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42842,
-      "forks": 2824,
-      "stars_period": 6346
+      "stars": 42936,
+      "forks": 2829,
+      "stars_period": 5515
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "description_ko": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars": 74055,
-      "forks": 7175,
-      "stars_period": 3360
+      "stars": 74114,
+      "forks": 7178,
+      "stars_period": 4166
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "description_ko": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 27515,
-      "forks": 924,
-      "stars_period": 11510
+      "stars": 27770,
+      "forks": 930,
+      "stars_period": 11610
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
-      "stars": 26062,
-      "forks": 2431,
-      "stars_period": 3197
+      "stars": 26105,
+      "forks": 2438,
+      "stars_period": 2531
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_ko": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22880,
-      "forks": 1900,
-      "stars_period": 4978
+      "stars": 22997,
+      "forks": 1915,
+      "stars_period": 4755
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "The agent that grows with you",
       "description_ko": "The agent that grows with you",
       "language": "Python",
-      "stars": 274543,
-      "forks": 62724,
-      "stars_period": 3924
+      "stars": 274622,
+      "forks": 62741,
+      "stars_period": 3944
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "description_ko": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
-      "stars": 50285,
-      "forks": 8258,
-      "stars_period": 1406
+      "stars": 50315,
+      "forks": 8260,
+      "stars_period": 1443
     }
   ]
 }
