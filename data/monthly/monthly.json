@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-20",
-  "fetched_at": "2026-12-20T12:17:55+09:00",
+  "fetched_at": "2026-12-20T20:30:01+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_ko": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "stars": 46936,
-      "forks": 16897,
+      "stars": 47175,
+      "forks": 16983,
       "stars_period": 36442
     },
     {
@@ -22,8 +22,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 39733,
-      "forks": 3659,
+      "stars": 39794,
+      "forks": 3662,
       "stars_period": 28307
     },
     {
@@ -33,8 +33,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars": 12293,
-      "forks": 1443,
+      "stars": 12345,
+      "forks": 1450,
       "stars_period": 4307
     },
     {
@@ -44,8 +44,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": 85934,
-      "forks": 7793,
+      "stars": 86006,
+      "forks": 7799,
       "stars_period": 15712
     },
     {
@@ -55,8 +55,8 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "description_ko": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
-      "stars": 74802,
-      "forks": 6868,
+      "stars": 74873,
+      "forks": 6871,
       "stars_period": 14808
     },
     {
@@ -66,8 +66,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 196939,
-      "forks": 12753,
+      "stars": 197780,
+      "forks": 12804,
       "stars_period": 67271
     },
     {
@@ -77,8 +77,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
       "language": "TypeScript",
-      "stars": 105889,
-      "forks": 17718,
+      "stars": 106141,
+      "forks": 17753,
       "stars_period": 40427
     },
     {
@@ -88,8 +88,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "stars": 47988,
-      "forks": 10410,
+      "stars": 48281,
+      "forks": 10563,
       "stars_period": 6031
     },
     {
@@ -99,7 +99,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "description_ko": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18507,
+      "stars": 18531,
       "forks": 1810,
       "stars_period": 8057
     },
@@ -110,8 +110,8 @@
       "description": "Cursor plugin specification and official plugins",
       "description_ko": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": 26453,
-      "forks": 3023,
+      "stars": 26532,
+      "forks": 3034,
       "stars_period": 9069
     }
   ]

@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-20",
-  "fetched_at": "2026-12-20T12:17:55+09:00",
+  "fetched_at": "2026-12-20T20:30:01+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "description_ko": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": 3051,
-      "forks": 290,
-      "stars_period": 351,
-      "stars_today": 351
+      "stars": 3514,
+      "forks": 328,
+      "stars_period": 1241,
+      "stars_today": 1241
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_ko": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": 5437,
-      "forks": 349,
-      "stars_period": 1319,
-      "stars_today": 1319
+      "stars": 5945,
+      "forks": 383,
+      "stars_period": 1368,
+      "stars_today": 1368
     },
     {
       "rank": 3,
@@ -35,10 +35,10 @@
       "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "description_ko": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 52214,
-      "forks": 7600,
-      "stars_period": 91,
-      "stars_today": 91
+      "stars": 52408,
+      "forks": 7616,
+      "stars_period": 613,
+      "stars_today": 613
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "description_ko": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
-      "stars": 493,
-      "forks": 275,
-      "stars_period": 21,
-      "stars_today": 21
+      "stars": 595,
+      "forks": 296,
+      "stars_period": 326,
+      "stars_today": 326
     },
     {
       "rank": 5,
@@ -59,10 +59,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 353137,
-      "forks": 29932,
-      "stars_period": 1170,
-      "stars_today": 1170
+      "stars": 353431,
+      "forks": 29949,
+      "stars_period": 937,
+      "stars_today": 937
     },
     {
       "rank": 6,
@@ -71,10 +71,10 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "description_ko": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars": 66234,
-      "forks": 11641,
-      "stars_period": 382,
-      "stars_today": 382
+      "stars": 66325,
+      "forks": 11645,
+      "stars_period": 340,
+      "stars_today": 340
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_ko": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": 11139,
-      "forks": 907,
-      "stars_period": 595,
-      "stars_today": 595
+      "stars": 11331,
+      "forks": 914,
+      "stars_period": 532,
+      "stars_today": 532
     },
     {
       "rank": 8,
@@ -95,10 +95,10 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "description_ko": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
-      "stars": 4154,
-      "forks": 909,
-      "stars_period": 304,
-      "stars_today": 304
+      "stars": 4258,
+      "forks": 914,
+      "stars_period": 326,
+      "stars_today": 326
     },
     {
       "rank": 9,
@@ -107,10 +107,10 @@
       "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "description_ko": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
       "language": "C",
-      "stars": 24887,
-      "forks": 2448,
-      "stars_period": 77,
-      "stars_today": 77
+      "stars": 24941,
+      "forks": 2453,
+      "stars_period": 202,
+      "stars_today": 202
     },
     {
       "rank": 10,
@@ -119,10 +119,10 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "description_ko": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
-      "stars": 15807,
-      "forks": 3280,
-      "stars_period": 299,
-      "stars_today": 299
+      "stars": 16011,
+      "forks": 3289,
+      "stars_period": 632,
+      "stars_today": 632
     }
   ]
 }
