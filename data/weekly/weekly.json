@@ -1,7 +1,7 @@
 {
   "period": "weekly",
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T23:00:08+09:00",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T08:58:10+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 21498,
-      "forks": 3616,
+      "stars": 21871,
+      "forks": 3671,
       "stars_period": 9491
     },
     {
@@ -22,8 +22,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 론칭 영상 및 모션 디자인.",
       "language": "TypeScript",
-      "stars": 8099,
-      "forks": 523,
+      "stars": 8780,
+      "forks": 568,
       "stars_period": 4287
     },
     {
@@ -33,8 +33,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 12563,
-      "forks": 1472,
+      "stars": 12622,
+      "forks": 1478,
       "stars_period": 3746
     },
     {
@@ -42,10 +42,10 @@
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습이 클로드의 완벽함을 만들어줍니다",
+      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 Claude는 완벽해집니다.",
       "language": "HTML",
-      "stars": 74645,
-      "forks": 7228,
+      "stars": 74836,
+      "forks": 7243,
       "stars_period": 4495
     },
     {
@@ -53,10 +53,10 @@
       "full_name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 지원",
+      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 제공",
       "language": "TypeScript",
-      "stars": 23032,
-      "forks": 2283,
+      "stars": 23586,
+      "forks": 2315,
       "stars_period": 10070
     },
     {
@@ -64,10 +64,10 @@
       "full_name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 제작된 최신 Windows 작업 관리자.",
+      "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 구축된 최신 Windows 작업 관리자.",
       "language": "Rust",
-      "stars": 30452,
-      "forks": 1014,
+      "stars": 30953,
+      "forks": 1027,
       "stars_period": 11319
     },
     {
@@ -77,8 +77,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
       "language": "Python",
-      "stars": 7547,
-      "forks": 747,
+      "stars": 7608,
+      "forks": 752,
       "stars_period": 2090
     },
     {
@@ -88,8 +88,8 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "description_ko": "AI 학습 및 추론 워크로드의 과제를 해결하도록 설계된 고성능 분산 파일 시스템입니다.",
       "language": "C++",
-      "stars": 11394,
-      "forks": 1255,
+      "stars": 11581,
+      "forks": 1265,
       "stars_period": 419
     },
     {
@@ -99,8 +99,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
       "language": "Shell",
-      "stars": 354346,
-      "forks": 30032,
+      "stars": 354632,
+      "forks": 30025,
       "stars_period": 7773
     },
     {
@@ -110,8 +110,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "description_ko": "모델을 GPU, RAM, SSD에 분산하여 일반적인 Mac 및 PC에서 실행할 수 있도록 하는 오픈 소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 작동합니다.",
       "language": "Rust",
-      "stars": 23648,
-      "forks": 1991,
+      "stars": 23863,
+      "forks": 2002,
       "stars_period": 4510
     }
   ]
