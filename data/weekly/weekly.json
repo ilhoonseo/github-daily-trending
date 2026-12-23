@@ -1,7 +1,7 @@
 {
   "period": "weekly",
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T21:58:55+09:00",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T07:29:25+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 출시 영상 및 모션 디자인.",
       "language": "TypeScript",
-      "stars": 11109,
-      "forks": 682,
+      "stars": 11540,
+      "forks": 714,
       "stars_period": 8028
     },
     {
@@ -22,8 +22,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 12881,
-      "forks": 1501,
+      "stars": 12927,
+      "forks": 1507,
       "stars_period": 3920
     },
     {
@@ -31,10 +31,10 @@
       "full_name": "shanraisshan/claude-code-best-practice",
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 Claude는 완벽해집니다.",
+      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 Claude는 완벽해집니다",
       "language": "HTML",
-      "stars": 75322,
-      "forks": 7290,
+      "stars": 75424,
+      "forks": 7297,
       "stars_period": 5211
     },
     {
@@ -44,8 +44,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 22906,
-      "forks": 3895,
+      "stars": 23153,
+      "forks": 3927,
       "stars_period": 7614
     },
     {
@@ -53,10 +53,10 @@
       "full_name": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "description_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템입니다.",
+      "description_ko": "AI 학습 및 추론 워크로드의 과제를 해결하도록 설계된 고성능 분산 파일 시스템입니다.",
       "language": "C++",
-      "stars": 12399,
-      "forks": 1305,
+      "stars": 12528,
+      "forks": 1314,
       "stars_period": 1383
     },
     {
@@ -66,8 +66,8 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "description_ko": "빠른 네이티브 Microsoft Teams 채팅 클라이언트.",
       "language": "Rust",
-      "stars": 3814,
-      "forks": 415,
+      "stars": 3851,
+      "forks": 419,
       "stars_period": 2253
     },
     {
@@ -75,10 +75,10 @@
       "full_name": "Ray-lea/Argus",
       "url": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 제작된 최신 Windows 작업 관리자.",
+      "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 구축된 최신 Windows 작업 관리자.",
       "language": "Rust",
-      "stars": 33900,
-      "forks": 1113,
+      "stars": 34541,
+      "forks": 1126,
       "stars_period": 11708
     },
     {
@@ -88,8 +88,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
       "language": "Python",
-      "stars": 7832,
-      "forks": 776,
+      "stars": 7876,
+      "forks": 778,
       "stars_period": 2379
     },
     {
@@ -97,10 +97,10 @@
       "full_name": "twobirdsfly/Hentai-Park",
       "url": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스 플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 지원",
+      "description_ko": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | 이미지, 동영상, ASMR, 소설 및 게임 리소스를 위한 크로스플랫폼 성인 콘텐츠 클라이언트. 통합 검색, 순위, 읽기, 재생, 구독, 오프라인 다운로드 및 개인정보 보호 기능 지원",
       "language": "TypeScript",
-      "stars": 24747,
-      "forks": 2404,
+      "stars": 24880,
+      "forks": 2414,
       "stars_period": 7768
     },
     {
@@ -110,8 +110,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "description_ko": "비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장. 봇이 없는 로컬 SQLite, BYOK 및 Granola에 대한 네이티브 Rust/GPUI 대안.",
       "language": "Rust",
-      "stars": 13569,
-      "forks": 1021,
+      "stars": 13786,
+      "forks": 1031,
       "stars_period": 2823
     }
   ]
