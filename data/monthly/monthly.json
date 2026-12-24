@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-24",
-  "fetched_at": "2026-12-24T07:29:25+09:00",
+  "fetched_at": "2026-12-24T13:36:57+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 근거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 지속.",
       "language": "Go",
-      "stars": 50732,
-      "forks": 18291,
-      "stars_period": 34089
+      "stars": 50951,
+      "forks": 18358,
+      "stars_period": 33801
     },
     {
       "rank": 2,
@@ -22,31 +22,31 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 12927,
-      "forks": 1507,
-      "stars_period": 4790
+      "stars": 12964,
+      "forks": 1508,
+      "stars_period": 4867
     },
     {
       "rank": 3,
-      "full_name": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 88개의 스킬, 17개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
-      "language": "Python",
-      "stars": 40587,
-      "forks": 3522,
-      "stars_period": 23986
-    },
-    {
-      "rank": 4,
       "full_name": "p-e-w/heretic",
       "url": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 49731,
-      "forks": 11268,
-      "stars_period": 7277
+      "stars": 49758,
+      "forks": 11284,
+      "stars_period": 7204
+    },
+    {
+      "rank": 4,
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 88개의 스킬, 17개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
+      "language": "Python",
+      "stars": 40626,
+      "forks": 3524,
+      "stars_period": 22094
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 207656,
-      "forks": 13482,
-      "stars_period": 72467
+      "stars": 208515,
+      "forks": 13530,
+      "stars_period": 74100
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 87088,
-      "forks": 7753,
-      "stars_period": 14720
+      "stars": 87148,
+      "forks": 7761,
+      "stars_period": 14246
     },
     {
       "rank": 7,
@@ -77,42 +77,42 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 드롭하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 144996,
-      "forks": 15548,
-      "stars_period": 16063
+      "stars": 145214,
+      "forks": 15561,
+      "stars_period": 16540
     },
     {
       "rank": 8,
-      "full_name": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "description_ko": "GitHub에 등록된 설명이 없는 레포지토리.",
-      "language": "TypeScript",
-      "stars": 109813,
-      "forks": 18197,
-      "stars_period": 38900
+      "full_name": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_ko": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 7913,
+      "forks": 780,
+      "stars_period": 3336
     },
     {
       "rank": 9,
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "description_ko": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "stars": 13733,
+      "forks": 1427,
+      "stars_period": 5386
+    },
+    {
+      "rank": 10,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_ko": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 원격 측정 없음.",
       "language": "JavaScript",
-      "stars": 44146,
-      "forks": 2908,
-      "stars_period": 9706
-    },
-    {
-      "rank": 10,
-      "full_name": "cursor/plugins",
-      "url": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "description_ko": "Cursor 플러그인 사양 및 공식 플러그인",
-      "language": "TypeScript",
-      "stars": 27374,
-      "forks": 2990,
-      "stars_period": 8970
+      "stars": 44185,
+      "forks": 2911,
+      "stars_period": 9936
     }
   ]
 }
