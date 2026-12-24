@@ -1,7 +1,7 @@
 {
   "period": "monthly",
-  "date": "2026-12-24",
-  "fetched_at": "2026-12-24T22:06:01+09:00",
+  "date": "2026-12-25",
+  "fetched_at": "2026-12-25T07:25:33+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -9,10 +9,10 @@
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 근거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 지속.",
+      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 근거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속성.",
       "language": "Go",
-      "stars": 51301,
-      "forks": 18494,
+      "stars": 51606,
+      "forks": 18623,
       "stars_period": 33801
     },
     {
@@ -22,8 +22,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 49795,
-      "forks": 11305,
+      "stars": 49833,
+      "forks": 11329,
       "stars_period": 7204
     },
     {
@@ -33,8 +33,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 13021,
-      "forks": 1515,
+      "stars": 13063,
+      "forks": 1518,
       "stars_period": 4867
     },
     {
@@ -44,8 +44,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 209832,
-      "forks": 13625,
+      "stars": 210640,
+      "forks": 13671,
       "stars_period": 74100
     },
     {
@@ -55,8 +55,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
       "language": "Python",
-      "stars": 26850,
-      "forks": 2534,
+      "stars": 26921,
+      "forks": 2542,
       "stars_period": 7733
     },
     {
@@ -66,8 +66,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "description_ko": "1위 에이전트형 소셜 검색 엔진. Reddit, X, YouTube, TikTok, HN, Polymarket 및 15개 이상의 소스에서 모든 주제를 조사하는 AI 에이전트 스킬.",
       "language": "Python",
-      "stars": 87255,
-      "forks": 7759,
+      "stars": 87345,
+      "forks": 7767,
       "stars_period": 14246
     },
     {
@@ -75,10 +75,10 @@
       "full_name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 드롭하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
+      "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 145519,
-      "forks": 15581,
+      "stars": 145763,
+      "forks": 15599,
       "stars_period": 16540
     },
     {
@@ -86,9 +86,9 @@
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "description_ko": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
       "language": "Python",
-      "stars": 7988,
+      "stars": 8046,
       "forks": 793,
       "stars_period": 3336
     },
@@ -99,8 +99,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "description_ko": "버그 헌팅 및 외부 레드팀 작업을 위한 Claude Code 스킬 번들 - 24개의 핵심 취약점 클래스에 걸쳐 선별된 88개의 스킬, 17개의 슬래시 명령, 681개의 공개 보고서 패턴, 그리고 엔터프라이즈 ID + 인프라 공격 매트릭스.",
       "language": "Python",
-      "stars": 40692,
-      "forks": 3527,
+      "stars": 40757,
+      "forks": 3529,
       "stars_period": 22094
     },
     {
@@ -108,10 +108,10 @@
       "full_name": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "description_ko": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "description_ko": "Codex, Claude, Cursor 및 기타 AI 코딩 에이전트를 사용하는 디자이너 및 빌더를 위한 에이전트 스킬. DesignCode에서 저는 AI 도구를 사용하여 앱과 게임을 만드는 방법에 대한 과정을 가르칩니다.",
       "language": "HTML",
-      "stars": 13830,
-      "forks": 1438,
+      "stars": 13887,
+      "forks": 1444,
       "stars_period": 5386
     }
   ]
