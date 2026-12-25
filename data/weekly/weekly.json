@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2026-12-25",
-  "fetched_at": "2026-12-25T13:16:39+09:00",
+  "fetched_at": "2026-12-25T21:56:57+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 출시 영상 및 모션 디자인.",
       "language": "TypeScript",
-      "stars": 12423,
-      "forks": 778,
+      "stars": 12637,
+      "forks": 785,
       "stars_period": 9476
     },
     {
@@ -22,97 +22,97 @@
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "description_ko": "AI 학습 및 추론 워크로드의 과제를 해결하기 위해 설계된 고성능 분산 파일 시스템입니다.",
       "language": "C++",
-      "stars": 12715,
-      "forks": 1332,
+      "stars": 12758,
+      "forks": 1339,
       "stars_period": 2094
     },
     {
       "rank": 3,
-      "full_name": "fastrepl/anarlog",
-      "url": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "description_ko": "비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장. 봇이 없는 로컬 SQLite, BYOK 및 Granola에 대한 네이티브 Rust/GPUI 대안.",
-      "language": "Rust",
-      "stars": 14248,
-      "forks": 1054,
-      "stars_period": 3757
-    },
-    {
-      "rank": 4,
-      "full_name": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 클로드(Claude)는 완벽해집니다",
-      "language": "HTML",
-      "stars": 75721,
-      "forks": 7328,
-      "stars_period": 3798
-    },
-    {
-      "rank": 5,
       "full_name": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_ko": "모든 웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.",
       "language": "Python",
-      "stars": 10278,
-      "forks": 958,
+      "stars": 10836,
+      "forks": 1009,
       "stars_period": 3416
     },
     {
+      "rank": 4,
+      "full_name": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "description_ko": "비공개 회의를 위한 오픈 소스, 로컬 우선 AI 메모장. 봇이 없는 로컬 SQLite, BYOK 및 Granola에 대한 네이티브 Rust/GPUI 대안.",
+      "language": "Rust",
+      "stars": 14391,
+      "forks": 1059,
+      "stars_period": 3757
+    },
+    {
+      "rank": 5,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_ko": "바이브 코딩부터 에이전틱 엔지니어링까지 - 연습을 통해 클로드(Claude)는 완벽해집니다",
+      "language": "HTML",
+      "stars": 75807,
+      "forks": 7334,
+      "stars_period": 3798
+    },
+    {
       "rank": 6,
-      "full_name": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
+      "full_name": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "description_ko": "LLM 취약점 스캐너",
       "language": "Python",
-      "stars": 8072,
-      "forks": 797,
-      "stars_period": 2406
+      "stars": 13144,
+      "forks": 1936,
+      "stars_period": 2487
     },
     {
       "rank": 7,
-      "full_name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "description_ko": "OpenAI 플러그인",
-      "language": "JavaScript",
-      "stars": 13088,
-      "forks": 1519,
-      "stars_period": 2416
-    },
-    {
-      "rank": 8,
-      "full_name": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 구축된 최신 Windows 작업 관리자.",
-      "language": "Rust",
-      "stars": 36342,
-      "forks": 1182,
-      "stars_period": 11887
-    },
-    {
-      "rank": 9,
       "full_name": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "description_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\"",
       "language": "Python",
-      "stars": 43495,
-      "forks": 6845,
+      "stars": 43638,
+      "forks": 6860,
       "stars_period": 3183
     },
     {
-      "rank": 10,
+      "rank": 8,
       "full_name": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "description_ko": "Claude Code, Codex, Cursor 및 Gemini CLI용 재사용 가능한 AI 에이전트 스킬 3,946개 이상. AAS Core는 로컬 카탈로그 검색, 에이전트 소유 선택 및 계획 미리 보기를 추가합니다. CLI, MCP 및 플러그인.",
       "language": "Python",
-      "stars": 54938,
-      "forks": 7858,
+      "stars": 55004,
+      "forks": 7869,
       "stars_period": 3231
+    },
+    {
+      "rank": 9,
+      "full_name": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description_ko": "现代 Windows 任务管理器 · Rust와 GPUI Kit으로 구축된 최신 Windows 작업 관리자.",
+      "language": "Rust",
+      "stars": 36856,
+      "forks": 1199,
+      "stars_period": 11887
+    },
+    {
+      "rank": 10,
+      "full_name": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "description_ko": "고성능 자체 호스팅 사진 및 동영상 관리 솔루션.",
+      "language": "TypeScript",
+      "stars": 123992,
+      "forks": 8085,
+      "stars_period": 2210
     }
   ]
 }
