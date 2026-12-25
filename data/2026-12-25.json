@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-25",
-  "fetched_at": "2026-12-25T07:25:33+09:00",
+  "fetched_at": "2026-12-25T13:16:39+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "description_ko": "다양한 플랫폼에서 전문가 수준의 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
       "language": "Python",
-      "stars": 169898,
-      "forks": 17703,
-      "stars_period": 1267,
-      "stars_today": 1267
+      "stars": 170371,
+      "forks": 17747,
+      "stars_period": 1251,
+      "stars_today": 1251
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 스킬, 프롬프트 및 스크립트",
       "language": "JavaScript",
-      "stars": 9333,
-      "forks": 587,
-      "stars_period": 550,
-      "stars_today": 550
+      "stars": 9541,
+      "forks": 598,
+      "stars_period": 560,
+      "stars_today": 560
     },
     {
       "rank": 3,
@@ -35,10 +35,10 @@
       "description": "Agent Skills for Google products and technologies",
       "description_ko": "Google 제품 및 기술에 대한 상담원 스킬",
       "language": "Python",
-      "stars": 27407,
-      "forks": 2271,
-      "stars_period": 265,
-      "stars_today": 265
+      "stars": 27514,
+      "forks": 2275,
+      "stars_period": 267,
+      "stars_today": 267
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "description_ko": "NVIDIA Open Computer Agent(NOCA): 격리된 대상 머신에서 데스크톱, 브라우저 및 터미널 워크플로를 위한 컴퓨터 사용 에이전트 및 CLI.",
       "language": "Python",
-      "stars": 12214,
-      "forks": 1030,
-      "stars_period": 1654,
-      "stars_today": 1654
+      "stars": 12453,
+      "forks": 1059,
+      "stars_period": 1669,
+      "stars_today": 1669
     },
     {
       "rank": 5,
@@ -59,10 +59,10 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "description_ko": "AI 에이전트 툴킷: 통합 LLM API, 에이전트 루프, TUI, 코딩 에이전트 CLI",
       "language": "TypeScript",
-      "stars": 129369,
-      "forks": 16808,
-      "stars_period": 424,
-      "stars_today": 424
+      "stars": 129478,
+      "forks": 16824,
+      "stars_period": 422,
+      "stars_today": 422
     },
     {
       "rank": 6,
@@ -71,10 +71,10 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 210640,
-      "forks": 13671,
-      "stars_period": 3015,
-      "stars_today": 3015
+      "stars": 211393,
+      "forks": 13727,
+      "stars_period": 3035,
+      "stars_today": 3035
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_ko": "모든 웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.",
       "language": "Python",
-      "stars": 9886,
-      "forks": 930,
-      "stars_period": 1391,
-      "stars_today": 1391
+      "stars": 10278,
+      "forks": 958,
+      "stars_period": 986,
+      "stars_today": 986
     },
     {
       "rank": 8,
@@ -95,10 +95,10 @@
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "description_ko": "이전 명칭: Awesome ChatGPT Prompts. 커뮤니티에서 프롬프트를 공유하고, 발견하고, 수집하세요. 무료 및 오픈 소스 — 완벽한 개인 정보 보호를 위해 조직에서 직접 호스팅하세요.",
       "language": "MDX",
-      "stars": 181062,
-      "forks": 22926,
-      "stars_period": 146,
-      "stars_today": 146
+      "stars": 181252,
+      "forks": 22937,
+      "stars_period": 127,
+      "stars_today": 127
     },
     {
       "rank": 9,
@@ -107,10 +107,10 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "description_ko": "단일 이미지로 실시간 얼굴 교환 및 원클릭 동영상 딥페이크 생성",
       "language": "Python",
-      "stars": 101857,
-      "forks": 14834,
-      "stars_period": 447,
-      "stars_today": 447
+      "stars": 102046,
+      "forks": 14852,
+      "stars_period": 450,
+      "stars_today": 450
     },
     {
       "rank": 10,
@@ -119,10 +119,10 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "description_ko": "알리바바 규모에서 안전성, 속도, 효율성, 실전 검증을 거친 솔루션. 하이브리드 아키텍처 코드 검토 도구: 결정적 파이프라인 + LLM 에이전트, 정확한 라인 수준의 코멘트, 내장된 다국어 규칙 세트(NPE, 스레드 안전성, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
       "language": "Go",
-      "stars": 60816,
-      "forks": 4703,
-      "stars_period": 440,
-      "stars_today": 440
+      "stars": 60922,
+      "forks": 4710,
+      "stars_period": 444,
+      "stars_today": 444
     }
   ]
 }
