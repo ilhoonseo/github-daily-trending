@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-26",
-  "fetched_at": "2026-12-26T13:14:28+09:00",
+  "fetched_at": "2026-12-26T21:17:26+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 증거 기반 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속성.",
       "language": "Go",
-      "stars": 52967,
-      "forks": 19060,
+      "stars": 53265,
+      "forks": 19159,
       "stars_period": 32473
     },
     {
@@ -22,8 +22,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 10055,
-      "forks": 1743,
+      "stars": 10128,
+      "forks": 1753,
       "stars_period": 7891
     },
     {
@@ -33,86 +33,86 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
       "language": "Python",
-      "stars": 49938,
-      "forks": 11393,
+      "stars": 49968,
+      "forks": 11410,
       "stars_period": 6998
     },
     {
       "rank": 4,
-      "full_name": "openai/plugins",
-      "url": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "description_ko": "OpenAI 플러그인",
-      "language": "JavaScript",
-      "stars": 13191,
-      "forks": 1532,
-      "stars_period": 4910
-    },
-    {
-      "rank": 5,
-      "full_name": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
-      "language": "TypeScript",
-      "stars": 213685,
-      "forks": 13913,
-      "stars_period": 76589
-    },
-    {
-      "rank": 6,
       "full_name": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
       "language": "Python",
-      "stars": 27154,
-      "forks": 2561,
+      "stars": 27208,
+      "forks": 2569,
       "stars_period": 7999
     },
     {
-      "rank": 7,
-      "full_name": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "description_ko": "Codex, Claude, Cursor 및 기타 AI 코딩 에이전트를 사용하는 디자이너 및 빌더를 위한 에이전트 스킬. DesignCode에서 저는 AI 도구를 사용하여 앱과 게임을 만드는 과정을 가르칩니다.",
-      "language": "HTML",
-      "stars": 14068,
-      "forks": 1462,
-      "stars_period": 5758
+      "rank": 5,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_ko": "OpenAI 플러그인",
+      "language": "JavaScript",
+      "stars": 13223,
+      "forks": 1537,
+      "stars_period": 4910
     },
     {
-      "rank": 8,
+      "rank": 6,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+      "language": "TypeScript",
+      "stars": 214429,
+      "forks": 13971,
+      "stars_period": 76589
+    },
+    {
+      "rank": 7,
       "full_name": "VoltAgent/awesome-design-md",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 146391,
-      "forks": 15628,
+      "stars": 146552,
+      "forks": 15633,
       "stars_period": 17655
     },
     {
-      "rank": 9,
+      "rank": 8,
       "full_name": "google-gemini/gemini-skills",
       "url": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
       "language": "Python",
-      "stars": 8233,
-      "forks": 812,
+      "stars": 8258,
+      "forks": 813,
       "stars_period": 3447
     },
     {
-      "rank": 10,
+      "rank": 9,
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_ko": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 호환됩니다. 텔레메트리 없음.",
       "language": "JavaScript",
-      "stars": 44512,
-      "forks": 2928,
+      "stars": 44594,
+      "forks": 2934,
       "stars_period": 10252
+    },
+    {
+      "rank": 10,
+      "full_name": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "description_ko": "Codex, Claude, Cursor 및 기타 AI 코딩 에이전트를 사용하는 디자이너 및 빌더를 위한 에이전트 스킬. DesignCode에서 저는 AI 도구를 사용하여 앱과 게임을 만드는 과정을 가르칩니다.",
+      "language": "HTML",
+      "stars": 14111,
+      "forks": 1464,
+      "stars_period": 5758
     }
   ]
 }
