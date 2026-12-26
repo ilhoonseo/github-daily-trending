@@ -1,7 +1,7 @@
 {
   "period": "daily",
-  "date": "2026-12-26",
-  "fetched_at": "2026-12-26T21:17:26+09:00",
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-27T06:18:03+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "description_ko": "📡 AI 기반의 나만의 뉴스 레이더. 영어 및 중국어로 일일 브리핑을 생성합니다. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 18787,
-      "forks": 2638,
+      "stars": 19460,
+      "forks": 2696,
       "stars_period": 1295,
       "stars_today": 1295
     },
@@ -21,10 +21,10 @@
       "full_name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "description_ko": "요청을 2D 게임 아트(캐릭터, 동작, 맵, 이제는 브라우저에서 플레이할 수 있는 게임 전체)로 전환하는 에이전트 기술.",
+      "description_ko": "요청을 2D 게임 아트(캐릭터, 동작, 맵, 이제는 브라우저에서 플레이할 수 있는 전체 게임)로 전환하는 에이전트 기술.",
       "language": "Python",
-      "stars": 7697,
-      "forks": 750,
+      "stars": 7963,
+      "forks": 761,
       "stars_period": 519,
       "stars_today": 519
     },
@@ -33,10 +33,10 @@
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "description_ko": "다양한 플랫폼에서 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
+      "description_ko": "다양한 플랫폼에서 전문가 수준의 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
       "language": "Python",
-      "stars": 172339,
-      "forks": 17916,
+      "stars": 172870,
+      "forks": 17941,
       "stars_period": 1280,
       "stars_today": 1280
     },
@@ -47,10 +47,10 @@
       "description": "Google's Operations Research tools:",
       "description_ko": "Google의 연산 연구 도구:",
       "language": "C++",
-      "stars": 15023,
-      "forks": 2661,
-      "stars_period": 127,
-      "stars_today": 127
+      "stars": 15212,
+      "forks": 2668,
+      "stars_period": 247,
+      "stars_today": 247
     },
     {
       "rank": 5,
@@ -59,8 +59,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_ko": "모든 웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.",
       "language": "Python",
-      "stars": 12160,
-      "forks": 1116,
+      "stars": 12733,
+      "forks": 1169,
       "stars_period": 1377,
       "stars_today": 1377
     },
@@ -71,8 +71,8 @@
       "description": "",
       "description_ko": "",
       "language": "TypeScript",
-      "stars": 10855,
-      "forks": 2407,
+      "stars": 10976,
+      "forks": 2418,
       "stars_period": 251,
       "stars_today": 251
     },
@@ -83,8 +83,8 @@
       "description": "The Open Standard for Generative UI",
       "description_ko": "생성형 UI를 위한 개방형 표준",
       "language": "TypeScript",
-      "stars": 26398,
-      "forks": 1734,
+      "stars": 26705,
+      "forks": 1743,
       "stars_period": 910,
       "stars_today": 910
     },
@@ -93,10 +93,10 @@
       "full_name": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "description_ko": "알리바바의 규모에서 안전성, 신속성, 효율성, 실전 검증을 거친 솔루션. 하이브리드 아키텍처 코드 검토 도구: 결정적 파이프라인 + LLM 에이전트, 정확한 라인 수준의 주석, 내장형 다국어 규칙 세트(NPE, 스레드 안전성, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
+      "description_ko": "알리바바의 규모에서 안전하고 빠르고 효율적이며 실전 검증을 거쳤습니다. 하이브리드 아키텍처 코드 검토 도구: 결정적 파이프라인 + LLM 에이전트, 정확한 라인 수준의 주석, 내장된 다국어 규칙 세트(NPE, 스레드 안전성, XSS, SQL 주입), OpenAI 및 Anthropic 호환.",
       "language": "Go",
-      "stars": 61513,
-      "forks": 4759,
+      "stars": 61836,
+      "forks": 4792,
       "stars_period": 437,
       "stars_today": 437
     },
@@ -107,8 +107,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 스킬, 프롬프트 및 스크립트",
       "language": "JavaScript",
-      "stars": 10527,
-      "forks": 647,
+      "stars": 10719,
+      "forks": 664,
       "stars_period": 736,
       "stars_today": 736
     },
@@ -117,12 +117,12 @@
       "full_name": "future-agi/future-agi",
       "url": "https://github.com/future-agi/future-agi",
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
-      "description_ko": "LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드투엔드 플랫폼입니다. 추적 · 평가 · 시뮬레이션 · 데이터셋 · 게이트웨이 · 가드레일. 자가 호스팅 가능. Apache 2.0.",
+      "description_ko": "LLM 및 AI 에이전트 애플리케이션을 평가, 관찰 및 개선하기 위한 오픈 소스 엔드투엔드 플랫폼. 추적 · 평가 · 시뮬레이션 · 데이터셋 · 게이트웨이 · 가드레일. 자가 호스팅 가능. Apache 2.0.",
       "language": "Python",
-      "stars": 6139,
-      "forks": 790,
-      "stars_period": 1180,
-      "stars_today": 1180
+      "stars": 6415,
+      "forks": 798,
+      "stars_period": 698,
+      "stars_today": 698
     }
   ]
 }
