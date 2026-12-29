@@ -1,7 +1,7 @@
 {
   "period": "monthly",
   "date": "2026-12-29",
-  "fetched_at": "2026-12-29T10:25:43+09:00",
+  "fetched_at": "2026-12-29T23:25:26+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,42 +11,42 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 28307,
-      "forks": 4974,
+      "stars": 29527,
+      "forks": 5211,
       "stars_period": 20027
     },
     {
       "rank": 2,
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 스킬, 프롬프트 및 스크립트",
+      "language": "JavaScript",
+      "stars": 11808,
+      "forks": 733,
+      "stars_period": 9950
+    },
+    {
+      "rank": 3,
       "full_name": "jesdga95/basalt",
       "url": "https://github.com/jesdga95/basalt",
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 10784,
-      "forks": 1871,
+      "stars": 10919,
+      "forks": 1896,
       "stars_period": 8430
     },
     {
-      "rank": 3,
+      "rank": 4,
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 증거 기반 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속성.",
       "language": "Go",
-      "stars": 56479,
-      "forks": 20200,
+      "stars": 57508,
+      "forks": 20585,
       "stars_period": 32080
-    },
-    {
-      "rank": 4,
-      "full_name": "langbot-app/LangBot",
-      "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
-      "language": "Python",
-      "stars": 27707,
-      "forks": 2610,
-      "stars_period": 8515
     },
     {
       "rank": 5,
@@ -55,31 +55,31 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 봇 플릿을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 220134,
-      "forks": 14347,
+      "stars": 222234,
+      "forks": 14503,
       "stars_period": 76969
     },
     {
       "rank": 6,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
+      "language": "Python",
+      "stars": 27831,
+      "forks": 2623,
+      "stars_period": 8515
+    },
+    {
+      "rank": 7,
       "full_name": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 13454,
-      "forks": 1559,
+      "stars": 13525,
+      "forks": 1569,
       "stars_period": 5116
-    },
-    {
-      "rank": 7,
-      "full_name": "p-e-w/heretic",
-      "url": "https://github.com/p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "description_ko": "훈련 없는 언어 모델 수정: 검열 제거, 슬롭 억제, 아첨 감소 등",
-      "language": "Python",
-      "stars": 50221,
-      "forks": 11512,
-      "stars_period": 6892
     },
     {
       "rank": 8,
@@ -88,8 +88,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 드롭하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 147970,
-      "forks": 15720,
+      "stars": 148506,
+      "forks": 15746,
       "stars_period": 18612
     },
     {
@@ -99,8 +99,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "description_ko": "Gemini API, SDK 및 모델/에이전트 상호작용을 위한 스킬",
       "language": "Python",
-      "stars": 8554,
-      "forks": 833,
+      "stars": 8624,
+      "forks": 842,
       "stars_period": 3743
     },
     {
@@ -110,8 +110,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "description_ko": "코딩 에이전트의 컨텍스트 창에서 도구 출력을 제외하는 무료 로컬 플러그인입니다. 샌드박스 및 SQLite FTS5 검색, 컨텍스트의 바이트 수가 99% 감소. Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI 및 4개의 추가 에이전트와 함께 작동합니다. 원격 측정 없음.",
       "language": "JavaScript",
-      "stars": 45035,
-      "forks": 2960,
+      "stars": 45140,
+      "forks": 2969,
       "stars_period": 10685
     }
   ]
