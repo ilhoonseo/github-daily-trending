@@ -1,7 +1,7 @@
 {
   "period": "weekly",
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T22:32:42+09:00",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T08:11:51+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘립니다. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24393,
-      "forks": 3146,
+      "stars": 24541,
+      "forks": 3162,
       "stars_period": 7285
     },
     {
@@ -20,10 +20,10 @@
       "full_name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "description_ko": "요청을 2D 게임 아트(캐릭터, 움직임, 맵, 이제는 브라우저에서 플레이할 수 있는 전체 게임)로 전환하는 에이전트 기술.",
+      "description_ko": "요청을 2D 게임 아트(캐릭터, 움직임, 맵, 이제는 브라우저에서 플레이할 수 있는 게임 전체)로 전환하는 에이전트 기술.",
       "language": "Python",
-      "stars": 14353,
-      "forks": 1154,
+      "stars": 14719,
+      "forks": 1186,
       "stars_period": 5225
     },
     {
@@ -33,8 +33,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_ko": "모든 웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.",
       "language": "Python",
-      "stars": 15788,
-      "forks": 1475,
+      "stars": 16065,
+      "forks": 1490,
       "stars_period": 8120
     },
     {
@@ -44,8 +44,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "description_ko": "NVIDIA Open Computer Agent(NOCA): 격리된 대상 머신에서 데스크톱, 브라우저 및 터미널 워크플로를 위한 컴퓨터 사용 에이전트 및 CLI입니다.",
       "language": "Python",
-      "stars": 14803,
-      "forks": 1336,
+      "stars": 14955,
+      "forks": 1362,
       "stars_period": 7007
     },
     {
@@ -53,10 +53,10 @@
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "description_ko": "다양한 플랫폼에서 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
+      "description_ko": "다양한 플랫폼에서 전문가 수준의 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
       "language": "Python",
-      "stars": 176300,
-      "forks": 18222,
+      "stars": 176608,
+      "forks": 18246,
       "stars_period": 8920
     },
     {
@@ -66,8 +66,8 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "description_ko": "AI 에이전트에게 인터넷 전체를 볼 수 있는 눈을 주세요. Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu를 읽고 검색하세요 — 하나의 CLI, API 수수료 없음.",
       "language": "Python",
-      "stars": 131020,
-      "forks": 11747,
+      "stars": 131230,
+      "forks": 11765,
       "stars_period": 6938
     },
     {
@@ -77,8 +77,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "description_ko": "PDF 및 Office 문서와 같은 복잡한 문서를 에이전트 워크플로에 적합한 LLM용 마크다운/JSON으로 변환합니다.",
       "language": "Python",
-      "stars": 89351,
-      "forks": 7207,
+      "stars": 89664,
+      "forks": 7225,
       "stars_period": 3455
     },
     {
@@ -86,10 +86,10 @@
       "full_name": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "description_ko": "LinkedIn을 위한 Claude 스킬. 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈길을 끄는 댓글을 작성하고, 피드를 분석하고, 게시 주기를 설정하는 등 모든 작업을 터미널에서 수행할 수 있는 12가지 Claude Code 및 Codex 스킬. Creative Content Crafts의 콘텐츠 엔지니어링. MIT.",
+      "description_ko": "LinkedIn을 위한 Claude 스킬. 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈길을 끄는 댓글을 작성하고, 피드를 분석하고, 게시 주기를 설정하는 12가지 Claude Code 및 Codex 스킬을 모두 터미널에서 이용할 수 있습니다. Creative Content Crafts의 콘텐츠 엔지니어링. MIT.",
       "language": "Python",
-      "stars": 9521,
-      "forks": 1221,
+      "stars": 9602,
+      "forks": 1230,
       "stars_period": 2594
     },
     {
@@ -99,8 +99,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "description_ko": "단일 이미지로 실시간 얼굴 교체 및 원클릭 동영상 딥페이크 생성",
       "language": "Python",
-      "stars": 103455,
-      "forks": 14986,
+      "stars": 103543,
+      "forks": 14989,
       "stars_period": 2906
     },
     {
@@ -108,10 +108,10 @@
       "full_name": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "description_ko": "오픈 소스 AI 캐릭터 레퍼런스 워크벤치 및 ComfyUI 플러그인 — 1,000개의 오리지널 캐릭터 시트(3면 + 의상 세부 정보), 포즈(깊이), 의상 및 인물 사진 + GPT 이미지, Gemini, Qwen, Doubao, PixAI 및 ComfyUI 스튜디오(中文 / EN / ไทย)가 포함된 4-in-1 갤러리",
+      "description_ko": "오픈 소스 AI 캐릭터 레퍼런스 워크벤치 및 ComfyUI 플러그인 — 1,000개의 오리지널 캐릭터 시트(3면도 + 의상 세부 정보), 포즈(깊이), 의상 및 인물 사진 + GPT 이미지, Gemini, Qwen, Doubao, PixAI 및 ComfyUI 스튜디오(中文 / EN / ไทย)가 포함된 4-in-1 갤러리",
       "language": "TypeScript",
-      "stars": 13276,
-      "forks": 3380,
+      "stars": 13365,
+      "forks": 3393,
       "stars_period": 2195
     }
   ]

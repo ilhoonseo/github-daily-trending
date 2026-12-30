@@ -1,7 +1,7 @@
 {
   "period": "monthly",
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T22:32:42+09:00",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T08:11:51+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 31384,
-      "forks": 5504,
+      "stars": 32007,
+      "forks": 5631,
       "stars_period": 22629
     },
     {
@@ -22,8 +22,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 론칭 영상 및 모션 디자인.",
       "language": "TypeScript",
-      "stars": 16155,
-      "forks": 1039,
+      "stars": 16349,
+      "forks": 1051,
       "stars_period": 14602
     },
     {
@@ -33,8 +33,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 스킬, 프롬프트 및 스크립트",
       "language": "JavaScript",
-      "stars": 12018,
-      "forks": 747,
+      "stars": 12098,
+      "forks": 751,
       "stars_period": 9343
     },
     {
@@ -44,8 +44,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 11129,
-      "forks": 1949,
+      "stars": 11222,
+      "forks": 1968,
       "stars_period": 8607
     },
     {
@@ -53,10 +53,10 @@
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 근거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 지속.",
+      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 증거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속성.",
       "language": "Go",
-      "stars": 59137,
-      "forks": 21238,
+      "stars": 59714,
+      "forks": 21483,
       "stars_period": 32580
     },
     {
@@ -66,8 +66,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
       "language": "Python",
-      "stars": 28028,
-      "forks": 2640,
+      "stars": 28106,
+      "forks": 2645,
       "stars_period": 8715
     },
     {
@@ -77,8 +77,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 225032,
-      "forks": 14708,
+      "stars": 225799,
+      "forks": 14751,
       "stars_period": 78849
     },
     {
@@ -88,8 +88,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 13627,
-      "forks": 1581,
+      "stars": 13661,
+      "forks": 1583,
       "stars_period": 5229
     },
     {
@@ -99,8 +99,8 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "description_ko": "인기 브랜드 디자인 시스템에 의한 DESIGN.md 파일 분석 모음. 프로젝트에 하나를 추가하고 코딩 에이전트가 일치하는 UI를 생성하도록 하세요.",
       "language": null,
-      "stars": 149160,
-      "forks": 15791,
+      "stars": 149349,
+      "forks": 15802,
       "stars_period": 19330
     },
     {
@@ -108,10 +108,10 @@
       "full_name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘리세요. | 用 AI 构建你专属的新闻雷达",
+      "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘립니다. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24393,
-      "forks": 3146,
+      "stars": 24541,
+      "forks": 3162,
       "stars_period": 8209
     }
   ]

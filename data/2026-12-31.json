@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T08:11:51+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "description_ko": "Cursor 플러그인 사양 및 공식 플러그인",
+      "language": "TypeScript",
+      "stars": 32558,
+      "forks": 3439,
+      "stars_period": 2631,
+      "stars_today": 2631
+    },
+    {
+      "rank": 2,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description_ko": "요청을 2D 게임 아트(캐릭터, 움직임, 맵, 이제는 브라우저에서 플레이할 수 있는 게임 전체)로 전환하는 에이전트 기술.",
+      "language": "Python",
+      "stars": 14719,
+      "forks": 1186,
+      "stars_period": 2252,
+      "stars_today": 2252
+    },
+    {
+      "rank": 3,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
+      "language": "Shell",
+      "stars": 362322,
+      "forks": 30635,
+      "stars_period": 1703,
+      "stars_today": 1703
+    },
+    {
+      "rank": 4,
+      "full_name": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "description_ko": "VoxCPM2: 다국어 음성 생성, 창의적인 음성 디자인 및 실제와 같은 음성 복제를 위한 토크나이저 없는 TTS",
+      "language": "Python",
+      "stars": 46657,
+      "forks": 5282,
+      "stars_period": 487,
+      "stars_today": 487
+    },
+    {
+      "rank": 5,
+      "full_name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "description_ko": "코딩 에이전트를 위한 디자인 어휘. 세련되고 과감하게 방향을 잡고, 비평과 감사로 검토해 AI 티 나는 결과물을 출하 전에 잡아낸다.",
+      "language": "Rust",
+      "stars": 133957,
+      "forks": 8201,
+      "stars_period": 1077,
+      "stars_today": 1077
+    },
+    {
+      "rank": 6,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
+      "language": "Python",
+      "stars": 32006,
+      "forks": 5631,
+      "stars_period": 2028,
+      "stars_today": 2028
+    },
+    {
+      "rank": 7,
+      "full_name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "description_ko": "RAGFlow는 에이전트 네이티브 데이터베이스입니다. 즉, 컨텍스트 인프라로 성장한 RAG(Retrieval-Augmented Generation) 엔진입니다.",
+      "language": "Go",
+      "stars": 97183,
+      "forks": 11915,
+      "stars_period": 626,
+      "stars_today": 626
+    },
+    {
+      "rank": 8,
+      "full_name": "thisnick/agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "description": "Paused. Updates: thisnick.me/updates",
+      "description_ko": "일시 중지됨. 업데이트: thisnick.me/updates",
+      "language": "HTML",
+      "stars": 5769,
+      "forks": 2331,
+      "stars_period": 978,
+      "stars_today": 978
+    },
+    {
+      "rank": 9,
+      "full_name": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "description_ko": "Claude Code 및 AI 에이전트를 위한 마케팅 스킬. CRO, 카피라이팅, SEO, 애널리틱스, 성장 엔지니어링.",
+      "language": "JavaScript",
+      "stars": 69892,
+      "forks": 10481,
+      "stars_period": 409,
+      "stars_today": 409
+    },
+    {
+      "rank": 10,
+      "full_name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_ko": "PDF 및 Office 문서와 같은 복잡한 문서를 에이전트 워크플로에 적합한 LLM용 마크다운/JSON으로 변환합니다.",
+      "language": "Python",
+      "stars": 89663,
+      "forks": 7225,
+      "stars_period": 487,
+      "stars_today": 487
+    }
+  ]
+}
