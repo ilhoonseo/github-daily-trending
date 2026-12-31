@@ -1,7 +1,7 @@
 {
   "period": "daily",
   "date": "2026-12-31",
-  "fetched_at": "2026-12-31T08:11:51+09:00",
+  "fetched_at": "2026-12-31T13:45:00+09:00",
   "source": "https://github.com/trending?since=daily",
   "repos": [
     {
@@ -11,10 +11,10 @@
       "description": "Cursor plugin specification and official plugins",
       "description_ko": "Cursor 플러그인 사양 및 공식 플러그인",
       "language": "TypeScript",
-      "stars": 32558,
-      "forks": 3439,
-      "stars_period": 2631,
-      "stars_today": 2631
+      "stars": 33056,
+      "forks": 3507,
+      "stars_period": 2574,
+      "stars_today": 2574
     },
     {
       "rank": 2,
@@ -23,10 +23,10 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "description_ko": "요청을 2D 게임 아트(캐릭터, 움직임, 맵, 이제는 브라우저에서 플레이할 수 있는 게임 전체)로 전환하는 에이전트 기술.",
       "language": "Python",
-      "stars": 14719,
-      "forks": 1186,
-      "stars_period": 2252,
-      "stars_today": 2252
+      "stars": 15027,
+      "forks": 1205,
+      "stars_period": 2326,
+      "stars_today": 2326
     },
     {
       "rank": 3,
@@ -35,10 +35,10 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
       "language": "Shell",
-      "stars": 362322,
-      "forks": 30635,
-      "stars_period": 1703,
-      "stars_today": 1703
+      "stars": 362644,
+      "forks": 30665,
+      "stars_period": 1689,
+      "stars_today": 1689
     },
     {
       "rank": 4,
@@ -47,10 +47,10 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "description_ko": "VoxCPM2: 다국어 음성 생성, 창의적인 음성 디자인 및 실제와 같은 음성 복제를 위한 토크나이저 없는 TTS",
       "language": "Python",
-      "stars": 46657,
-      "forks": 5282,
-      "stars_period": 487,
-      "stars_today": 487
+      "stars": 46865,
+      "forks": 5300,
+      "stars_period": 495,
+      "stars_today": 495
     },
     {
       "rank": 5,
@@ -59,10 +59,10 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "description_ko": "코딩 에이전트를 위한 디자인 어휘. 세련되고 과감하게 방향을 잡고, 비평과 감사로 검토해 AI 티 나는 결과물을 출하 전에 잡아낸다.",
       "language": "Rust",
-      "stars": 133957,
-      "forks": 8201,
-      "stars_period": 1077,
-      "stars_today": 1077
+      "stars": 134183,
+      "forks": 8208,
+      "stars_period": 1065,
+      "stars_today": 1065
     },
     {
       "rank": 6,
@@ -71,10 +71,10 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 32006,
-      "forks": 5631,
-      "stars_period": 2028,
-      "stars_today": 2028
+      "stars": 32337,
+      "forks": 5687,
+      "stars_period": 2052,
+      "stars_today": 2052
     },
     {
       "rank": 7,
@@ -83,10 +83,10 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "description_ko": "RAGFlow는 에이전트 네이티브 데이터베이스입니다. 즉, 컨텍스트 인프라로 성장한 RAG(Retrieval-Augmented Generation) 엔진입니다.",
       "language": "Go",
-      "stars": 97183,
-      "forks": 11915,
-      "stars_period": 626,
-      "stars_today": 626
+      "stars": 97306,
+      "forks": 11924,
+      "stars_period": 635,
+      "stars_today": 635
     },
     {
       "rank": 8,
@@ -95,10 +95,10 @@
       "description": "Paused. Updates: thisnick.me/updates",
       "description_ko": "일시 중지됨. 업데이트: thisnick.me/updates",
       "language": "HTML",
-      "stars": 5769,
-      "forks": 2331,
-      "stars_period": 978,
-      "stars_today": 978
+      "stars": 5795,
+      "forks": 2346,
+      "stars_period": 1024,
+      "stars_today": 1024
     },
     {
       "rank": 9,
@@ -107,10 +107,10 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "description_ko": "Claude Code 및 AI 에이전트를 위한 마케팅 스킬. CRO, 카피라이팅, SEO, 애널리틱스, 성장 엔지니어링.",
       "language": "JavaScript",
-      "stars": 69892,
-      "forks": 10481,
-      "stars_period": 409,
-      "stars_today": 409
+      "stars": 70078,
+      "forks": 10494,
+      "stars_period": 313,
+      "stars_today": 313
     },
     {
       "rank": 10,
@@ -119,10 +119,10 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "description_ko": "PDF 및 Office 문서와 같은 복잡한 문서를 에이전트 워크플로에 적합한 LLM용 마크다운/JSON으로 변환합니다.",
       "language": "Python",
-      "stars": 89663,
-      "forks": 7225,
-      "stars_period": 487,
-      "stars_today": 487
+      "stars": 89929,
+      "forks": 7236,
+      "stars_period": 403,
+      "stars_today": 403
     }
   ]
 }
