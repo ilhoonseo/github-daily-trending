@@ -1,7 +1,7 @@
 {
   "period": "monthly",
-  "date": "2026-12-31",
-  "fetched_at": "2026-12-31T22:47:26+09:00",
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T08:02:58+09:00",
   "source": "https://github.com/trending?since=monthly",
   "repos": [
     {
@@ -11,8 +11,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 32822,
-      "forks": 5765,
+      "stars": 33127,
+      "forks": 5843,
       "stars_period": 24528
     },
     {
@@ -22,8 +22,8 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
       "language": "C++",
-      "stars": 11356,
-      "forks": 1990,
+      "stars": 11433,
+      "forks": 2006,
       "stars_period": 8831
     },
     {
@@ -31,10 +31,10 @@
       "full_name": "Leonxlnx/cinetic",
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 론칭 영상 및 모션 디자인.",
+      "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 출시 영상 및 모션 디자인.",
       "language": "TypeScript",
-      "stars": 16709,
-      "forks": 1079,
+      "stars": 16930,
+      "forks": 1095,
       "stars_period": 14739
     },
     {
@@ -42,10 +42,10 @@
       "full_name": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "description_ko": "요청을 2D 게임 아트(캐릭터, 움직임, 맵, 이제는 브라우저에서 플레이할 수 있는 게임 전체)로 전환하는 에이전트 기술.",
+      "description_ko": "요청을 2D 게임 아트(캐릭터, 동작, 맵, 이제는 브라우저에서 플레이할 수 있는 게임 전체)로 전환하는 에이전트 기술.",
       "language": "Python",
-      "stars": 15562,
-      "forks": 1258,
+      "stars": 15900,
+      "forks": 1288,
       "stars_period": 8223
     },
     {
@@ -55,8 +55,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
       "language": "Python",
-      "stars": 28237,
-      "forks": 2652,
+      "stars": 28284,
+      "forks": 2651,
       "stars_period": 8916
     },
     {
@@ -66,8 +66,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 스킬, 프롬프트 및 스크립트",
       "language": "JavaScript",
-      "stars": 12215,
-      "forks": 756,
+      "stars": 12271,
+      "forks": 760,
       "stars_period": 9640
     },
     {
@@ -75,10 +75,10 @@
       "full_name": "BaaRai/ARTEX",
       "url": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 증거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 연속성.",
+      "description_ko": "ARTEX: AI 기반 자율 침투 테스트 시스템. 자가 호스팅, 모델에 구애받지 않음, 근거에 기반한 결과. Autumn-27/ARTEX, AGPL-3.0의 커뮤니티 지속.",
       "language": "Go",
-      "stars": 60557,
-      "forks": 21847,
+      "stars": 60961,
+      "forks": 21998,
       "stars_period": 34314
     },
     {
@@ -88,8 +88,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
       "language": "TypeScript",
-      "stars": 227696,
-      "forks": 14885,
+      "stars": 228233,
+      "forks": 14931,
       "stars_period": 81784
     },
     {
@@ -97,10 +97,10 @@
       "full_name": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘립니다. | 用 AI 构建你专属的新闻雷达",
+      "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘리세요. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 24827,
-      "forks": 3192,
+      "stars": 24953,
+      "forks": 3200,
       "stars_period": 9290
     },
     {
@@ -110,8 +110,8 @@
       "description": "OpenAI Plugins",
       "description_ko": "OpenAI 플러그인",
       "language": "JavaScript",
-      "stars": 13706,
-      "forks": 1585,
+      "stars": 13739,
+      "forks": 1589,
       "stars_period": 5336
     }
   ]
