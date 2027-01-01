@@ -1,0 +1,128 @@
+{
+  "period": "daily",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T08:09:15+09:00",
+  "source": "https://github.com/trending?since=daily",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "description_ko": "Windows, Linux, Hackintosh 및 모든 EFI 부팅 가능 시스템(Rust)용 UEFI 프리-드라이버 NVIDIA GPU 언로커(SS+rebar+GPC/TPC 등): SEC2 스크러버 -> FWSEC/WPR2 -> 서명된 부터 -> 범용 임의 PLM 공격 falcgen 페이로드. 대부분의 RTX 20 30 40 및 GTX 16 시리즈에서 검증되었습니다.",
+      "language": "Rust",
+      "stars": 9459,
+      "forks": 642,
+      "stars_period": 1568,
+      "stars_today": 1568
+    },
+    {
+      "rank": 2,
+      "full_name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_ko": "진짜 엔지니어를 위한 스킬. 제 .agents 디렉터리에서 바로 가져왔습니다.",
+      "language": "Shell",
+      "stars": 364746,
+      "forks": 30844,
+      "stars_period": 1052,
+      "stars_today": 1052
+    },
+    {
+      "rank": 3,
+      "full_name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "description_ko": "Firecrawl은 에이전트를 더 스마트하게 만드는 지식 인프라입니다. Firecrawl은 에이전트를 웹과 모든 것을 아우르는 라이브러리인 Alexandria에 연결합니다.",
+      "language": "TypeScript",
+      "stars": 228293,
+      "forks": 11921,
+      "stars_period": 912,
+      "stars_today": 912
+    },
+    {
+      "rank": 4,
+      "full_name": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "description_ko": "SSH, SFTP, 포트 포워딩, VNC/RDP, AI 어시스턴트 및 MCP를 하나의 네이티브 창에서 사용 — Viva에서 Go 데스크톱 앱을 사용하세요. 웹뷰는 필요 없습니다. Docker를 통해 브라우저에서도 실행됩니다.",
+      "language": "Go",
+      "stars": 6881,
+      "forks": 624,
+      "stars_period": 160,
+      "stars_today": 160
+    },
+    {
+      "rank": 5,
+      "full_name": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "description_ko": "수백 개의 모델 및 제공업체. 하나의 명령어로 하드웨어에서 실행되는 항목을 찾을 수 있습니다.",
+      "language": "Rust",
+      "stars": 42448,
+      "forks": 2811,
+      "stars_period": 37,
+      "stars_today": 37
+    },
+    {
+      "rank": 6,
+      "full_name": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
+      "description_ko": "생각하고 행동하면서 보고, 듣고, 말하세요.",
+      "language": "Python",
+      "stars": 28357,
+      "forks": 2228,
+      "stars_period": 365,
+      "stars_today": 365
+    },
+    {
+      "rank": 7,
+      "full_name": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "description_ko": "Shannon은 웹 애플리케이션 및 API를 위한 AI 펜테스터입니다. Shannon은 소스 코드를 분석하고, 공격 벡터를 식별하며, 실제 취약점 공격을 실행하여 취약점이 프로덕션 환경에 도달하기 전에 이를 입증합니다.",
+      "language": "TypeScript",
+      "stars": 56430,
+      "forks": 6653,
+      "stars_period": 450,
+      "stars_today": 450
+    },
+    {
+      "rank": 8,
+      "full_name": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "description_ko": "🕵️‍♂️ 3만 개의 웹사이트에서 사용자 이름으로 특정인의 정보를 수집하세요.",
+      "language": "Python",
+      "stars": 43713,
+      "forks": 3629,
+      "stars_period": 683,
+      "stars_today": 683
+    },
+    {
+      "rank": 9,
+      "full_name": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "description_ko": "https://osv.dev 에서 제공하는 데이터를 사용하는 Go로 작성된 취약점 스캐너",
+      "language": "Go",
+      "stars": 12610,
+      "forks": 978,
+      "stars_period": 160,
+      "stars_today": 160
+    },
+    {
+      "rank": 10,
+      "full_name": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "description_ko": "진정한 독립 웹 브라우저",
+      "language": "Rust",
+      "stars": 73594,
+      "forks": 3563,
+      "stars_period": 168,
+      "stars_today": 168
+    }
+  ]
+}

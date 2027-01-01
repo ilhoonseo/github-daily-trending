@@ -1,0 +1,118 @@
+{
+  "period": "monthly",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T08:09:15+09:00",
+  "source": "https://github.com/trending?since=monthly",
+  "repos": [
+    {
+      "rank": 1,
+      "full_name": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드팀을 위한 자율 해킹 에이전트",
+      "language": "Python",
+      "stars": 34152,
+      "forks": 6046,
+      "stars_period": 26025
+    },
+    {
+      "rank": 2,
+      "full_name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_ko": "코딩 에이전트가 감독하는 코드 기반의 영화 같은 론칭 영상 및 모션 디자인.",
+      "language": "TypeScript",
+      "stars": 17341,
+      "forks": 1120,
+      "stars_period": 15206
+    },
+    {
+      "rank": 3,
+      "full_name": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_ko": "NVIDIA Blackwell에 최적화된 로컬 추론 엔진",
+      "language": "C++",
+      "stars": 11649,
+      "forks": 2068,
+      "stars_period": 8937
+    },
+    {
+      "rank": 4,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "description_ko": "2D 게임 에셋을 만드는 에이전트 스킬: 픽셀 아트 캐릭터, 스프라이트 시트, 캐릭터 애니메이션, 타일맵, 이펙트 및 브라우저에서 플레이할 수 있는 전체 게임. Claude Code, Codex, Grok 및 Antigravity용 AI 스프라이트 생성기로, Godot, Unity 및 Tiled로 내보낼 수 있습니다.",
+      "language": "Python",
+      "stars": 16673,
+      "forks": 1349,
+      "stars_period": 9413
+    },
+    {
+      "rank": 5,
+      "full_name": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 - 让 AI 在对话里干活 / 워크플로, 에이전트, 지식, 플러그인 / Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix용 봇, 예: ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica와 통합",
+      "language": "Python",
+      "stars": 28442,
+      "forks": 2662,
+      "stars_period": 9119
+    },
+    {
+      "rank": 6,
+      "full_name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca를 사용하면 자체 구독(예: Claude Code, Grok, Agy, Codex)으로 다수의 봇을 실행할 수 있습니다. 데스크톱, 모바일 및 원격 런타임에서 사용할 수 있습니다.",
+      "language": "TypeScript",
+      "stars": 229825,
+      "forks": 15051,
+      "stars_period": 82420
+    },
+    {
+      "rank": 7,
+      "full_name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "description_ko": "재생 가능한 증명 번들, 결정적 Go 검증기 및 격리된 샌드박스를 갖춘 자체 호스팅 방식의 자율 침투 테스트 플랫폼.",
+      "language": "Go",
+      "stars": 61820,
+      "forks": 22335,
+      "stars_period": 34539
+    },
+    {
+      "rank": 8,
+      "full_name": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘리세요. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 25267,
+      "forks": 3239,
+      "stars_period": 9553
+    },
+    {
+      "rank": 9,
+      "full_name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "description_ko": "Gemini 모델 데모를 구축하고 재현하는 데 사용되는 스킬, 프롬프트 및 스크립트",
+      "language": "JavaScript",
+      "stars": 12432,
+      "forks": 763,
+      "stars_period": 8854
+    },
+    {
+      "rank": 10,
+      "full_name": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "description_ko": "OpenAI 플러그인",
+      "language": "JavaScript",
+      "stars": 13827,
+      "forks": 1597,
+      "stars_period": 5392
+    }
+  ]
+}
