@@ -1,7 +1,7 @@
 {
   "period": "weekly",
   "date": "2027-01-02",
-  "fetched_at": "2027-01-02T08:09:15+09:00",
+  "fetched_at": "2027-01-02T13:33:01+09:00",
   "source": "https://github.com/trending?since=weekly",
   "repos": [
     {
@@ -11,9 +11,9 @@
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "description_ko": "2D 게임 에셋을 만드는 에이전트 스킬: 픽셀 아트 캐릭터, 스프라이트 시트, 캐릭터 애니메이션, 타일맵, 이펙트 및 브라우저에서 플레이할 수 있는 전체 게임. Claude Code, Codex, Grok 및 Antigravity용 AI 스프라이트 생성기로, Godot, Unity 및 Tiled로 내보낼 수 있습니다.",
       "language": "Python",
-      "stars": 16673,
-      "forks": 1349,
-      "stars_period": 8531
+      "stars": 16790,
+      "forks": 1355,
+      "stars_period": 9273
     },
     {
       "rank": 2,
@@ -22,9 +22,9 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "description_ko": "📡 나만의 AI 뉴스 레이더. 잡음은 줄이고, 신호는 늘리세요. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
-      "stars": 25267,
-      "forks": 3239,
-      "stars_period": 8402
+      "stars": 25325,
+      "forks": 3241,
+      "stars_period": 7767
     },
     {
       "rank": 3,
@@ -33,9 +33,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "description_ko": "PDF 및 Office 문서와 같은 복잡한 문서를 에이전트 워크플로에 적합한 LLM용 마크다운/JSON으로 변환합니다.",
       "language": "Python",
-      "stars": 90997,
-      "forks": 7305,
-      "stars_period": 4706
+      "stars": 91055,
+      "forks": 7313,
+      "stars_period": 5320
     },
     {
       "rank": 4,
@@ -44,9 +44,9 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "description_ko": "모든 웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링합니다. Claude Code, Codex, Cursor 및 OpenCode와 함께 작동합니다.",
       "language": "Python",
-      "stars": 18311,
-      "forks": 1679,
-      "stars_period": 7424
+      "stars": 18504,
+      "forks": 1701,
+      "stars_period": 7012
     },
     {
       "rank": 5,
@@ -55,9 +55,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "description_ko": "레드팀을 위한 자율 해킹 에이전트",
       "language": "Python",
-      "stars": 34154,
-      "forks": 6047,
-      "stars_period": 9499
+      "stars": 34402,
+      "forks": 6083,
+      "stars_period": 9949
     },
     {
       "rank": 6,
@@ -66,9 +66,9 @@
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "description_ko": "AI 에이전트에게 인터넷 전체를 볼 수 있는 눈을 주세요. Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu를 읽고 검색하세요 — 하나의 CLI, API 수수료 없음.",
       "language": "Python",
-      "stars": 132186,
-      "forks": 11867,
-      "stars_period": 8475
+      "stars": 132282,
+      "forks": 11877,
+      "stars_period": 8655
     },
     {
       "rank": 7,
@@ -77,9 +77,9 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "description_ko": "오픈 소스 AI 캐릭터 레퍼런스 워크벤치 및 ComfyUI 플러그인 — 1,000개의 오리지널 캐릭터 시트(3면도 + 의상 세부 정보), 포즈(깊이), 의상 및 인물 사진 + GPT 이미지, Gemini, Qwen, Doubao, PixAI 및 ComfyUI Studio(中文 / EN / ไทย)를 갖춘 4-in-1 갤러리",
       "language": "TypeScript",
-      "stars": 13998,
-      "forks": 3496,
-      "stars_period": 2643
+      "stars": 14044,
+      "forks": 3505,
+      "stars_period": 2851
     },
     {
       "rank": 8,
@@ -88,9 +88,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "description_ko": "다양한 플랫폼에서 전문적인 UI/UX를 구축하기 위한 디자인 인텔리전스를 제공하는 AI 기술입니다.",
       "language": "Python",
-      "stars": 177948,
-      "forks": 18369,
-      "stars_period": 8164
+      "stars": 178071,
+      "forks": 18382,
+      "stars_period": 6816
     },
     {
       "rank": 9,
@@ -99,9 +99,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "description_ko": "Render Anything Engine: AI에게 무엇을 만들지 지시하세요. TypeScript로 작성된 동영상, 모션 그래픽, 3D 및 게임을 Solid와 Three.js를 사용하여 사용자의 GPU에서 렌더링합니다. macOS, Linux 및 Windows에서 지원됩니다.",
       "language": "TypeScript",
-      "stars": 10277,
-      "forks": 729,
-      "stars_period": 2488
+      "stars": 10371,
+      "forks": 736,
+      "stars_period": 3557
     },
     {
       "rank": 10,
@@ -110,9 +110,9 @@
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "description_ko": "LinkedIn을 위한 Claude 스킬. 사람이 쓴 것 같은 LinkedIn 게시물을 작성하고, 눈길을 끄는 댓글을 작성하고, 피드를 분석하고, 게시 주기를 설정하는 등 모든 작업을 터미널에서 수행할 수 있는 12가지 Claude Code 및 Codex 스킬. Creative Content Crafts의 콘텐츠 엔지니어링. MIT.",
       "language": "Python",
-      "stars": 9956,
-      "forks": 1246,
-      "stars_period": 2947
+      "stars": 9985,
+      "forks": 1247,
+      "stars_period": 3072
     }
   ]
 }
